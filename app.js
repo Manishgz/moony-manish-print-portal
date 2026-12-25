@@ -2241,6 +2241,15 @@ const QR = (() => {
         .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
     }
 
+    function formatOptionBtn(text) {
+      const str = String(text || "").trim();
+      const m = str.match(/^(.*?)\s*(\([^()]+\))\s*$/);
+      if (m && m[1]) {
+        return `<span>${esc(m[1])}</span><small class="opt-sub">${esc(m[2])}</small>`;
+      }
+      return `<span>${esc(str)}</span>`;
+    }
+
     function showToast(msg, type = "info") {
       const root = document.getElementById("toast-root");
       if (!root) return;
@@ -2707,17 +2716,17 @@ const QR = (() => {
 
               <div>
                 <label class="label">${esc(t("colorLabel"))}</label>
-                <div class="grid-2">
-                  <button type="button" data-color="bw" class="${state.colorMode === "bw" ? "btn-primary" : "btn-ghost"}" style="padding:10px;">${esc(t("bwOption"))} • ₹${state.settings.bwRate}</button>
-                  <button type="button" data-color="color" class="${state.colorMode === "color" ? "btn-primary" : "btn-ghost"}" style="padding:10px;">${esc(t("colorOption"))} • ₹${state.settings.colorRate}</button>
+                <div class="grid-2" style="align-items:stretch;">
+                  <button type="button" data-color="bw" class="btn-option ${state.colorMode === "bw" ? "btn-primary" : "btn-ghost"}"><span>${esc(t("bwOption"))}</span><small class="opt-sub">₹${state.settings.bwRate} / ${esc(t("pagesShort"))}</small></button>
+                  <button type="button" data-color="color" class="btn-option ${state.colorMode === "color" ? "btn-primary" : "btn-ghost"}"><span>${esc(t("colorOption"))}</span><small class="opt-sub">₹${state.settings.colorRate} / ${esc(t("pagesShort"))}</small></button>
                 </div>
               </div>
 
               <div>
                 <label class="label">${esc(t("sidesLabel"))}</label>
-                <div class="grid-2">
-                  <button type="button" data-sides="single" class="${state.sides === "single" ? "btn-primary" : "btn-ghost"}" style="padding:10px;">${esc(t("singleSide"))}</button>
-                  <button type="button" data-sides="double" class="${state.sides === "double" ? "btn-primary" : "btn-ghost"}" style="padding:10px;">${esc(t("doubleSide"))}</button>
+                <div class="grid-2" style="align-items:stretch;">
+                  <button type="button" data-sides="single" class="btn-option ${state.sides === "single" ? "btn-primary" : "btn-ghost"}">${formatOptionBtn(t("singleSide"))}</button>
+                  <button type="button" data-sides="double" class="btn-option ${state.sides === "double" ? "btn-primary" : "btn-ghost"}">${formatOptionBtn(t("doubleSide"))}</button>
                 </div>
               </div>
 
@@ -2781,9 +2790,9 @@ const QR = (() => {
                 </div>
                 <strong class="tabular" style="font-size:18px;color:var(--success);">₹${p.total}</strong>
               </div>
-              <div class="grid-2">
-                <button type="button" data-paymode="upi" class="${state.payMethod === "upi" ? "btn-primary" : "btn-ghost"}">${esc(t("payModeUpi"))}</button>
-                <button type="button" data-paymode="cash" class="${state.payMethod === "cash" ? "btn-primary" : "btn-ghost"}">${esc(t("payModeCash"))}</button>
+              <div class="grid-2" style="align-items:stretch;">
+                <button type="button" data-paymode="upi" class="btn-option ${state.payMethod === "upi" ? "btn-primary" : "btn-ghost"}">${formatOptionBtn(t("payModeUpi"))}</button>
+                <button type="button" data-paymode="cash" class="btn-option ${state.payMethod === "cash" ? "btn-primary" : "btn-ghost"}">${formatOptionBtn(t("payModeCash"))}</button>
               </div>
               ${state.payMethod === "upi" ? `
                 <div class="sub-box stack" style="align-items:center;">
