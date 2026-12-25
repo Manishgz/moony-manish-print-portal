@@ -398,7 +398,34 @@ const QR = (() => {
     "docDeletedEarly": "Document erased immediately!",
     "eraseFullRowLabel": "Delete entire job card from queue when timer expires",
     "stPrivacy": "Document Privacy & Auto-Erase",
-    "privacyActive": "Auto-erase timer running"
+    "privacyActive": "Auto-erase timer running",
+    "previewBtn": "Preview",
+    "previewTitle": "Verify Document Before Print",
+    "previewSub": "Inspect the file and print settings to make sure everything is correct before printing.",
+    "verifyPrintBtn": "Verified — Print Now",
+    "rejectBtn": "Reject",
+    "browserPrintBtn": "Browser Print",
+    "openNewTabBtn": "Open File",
+    "rotateBtn": "Rotate",
+    "zoomInBtn": "Zoom",
+    "zoomFitBtn": "Fit",
+    "checkReadable": "File is clear & readable",
+    "checkSettings": "Pages, copies, color & sides match",
+    "checkPayment": "Payment / UPI details verified",
+    "rejectReasonLabel": "Reason if rejecting (wrong file)",
+    "rejectPlaceholder": "Optional note for customer...",
+    "reasonBlurry": "Blurry / unreadable",
+    "reasonWrongFile": "Wrong file uploaded",
+    "reasonMismatch": "Settings mismatch",
+    "reasonPayment": "Payment not verified",
+    "rejectedStatus": "Rejected",
+    "rejectedBannerTitle": "File Rejected by Shop Admin",
+    "requirePreviewLabel": "Require Admin Preview before every Print",
+    "demoPreviewNote": "Live file preview isn't stored for this simulated/reloaded record. Newly uploaded PDFs and photos in this browser appear directly above for inspection.",
+    "jobVerifiedToast": "Verified & sent to print!",
+    "jobRejectedToast": "File rejected — customer will see the reason.",
+    "reuploadBtn": "Upload Correct File",
+    "filterRejected": "Rejected"
   },
   "hi": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -554,7 +581,34 @@ const QR = (() => {
     "docDeletedEarly": "डॉक्यूमेंट तुरंत मिटा दिया गया!",
     "eraseFullRowLabel": "समय खत्म होने पर पूरा जॉब कार्ड क्यू से हटाएं",
     "stPrivacy": "डॉक्यूमेंट प्राइवेसी व ऑटो-इरेज़",
-    "privacyActive": "ऑटो-इरेज़ टाइमर चल रहा है"
+    "privacyActive": "ऑटो-इरेज़ टाइमर चल रहा है",
+    "previewBtn": "प्रीव्यू देखें",
+    "previewTitle": "प्रिंट से पहले डॉक्यूमेंट जांचें",
+    "previewSub": "प्रिंट शुरू करने से पहले देखें कि फ़ाइल और सेटिंग्स सही हैं या नहीं।",
+    "verifyPrintBtn": "सही है — प्रिंट करें",
+    "rejectBtn": "गलत है / रिजेक्ट",
+    "browserPrintBtn": "ब्राउज़र प्रिंट",
+    "openNewTabBtn": "फ़ाइल खोलें",
+    "rotateBtn": "घुमाएं",
+    "zoomInBtn": "ज़ूम",
+    "zoomFitBtn": "फ़िट",
+    "checkReadable": "फ़ाइल साफ़ और पढ़ने लायक है",
+    "checkSettings": "पेज, कॉपी, रंग व साइड सही हैं",
+    "checkPayment": "पेमेंट / UPI सही से वेरिफाई किया",
+    "rejectReasonLabel": "रिजेक्ट करने का कारण (अगर फ़ाइल गलत हो)",
+    "rejectPlaceholder": "ग्राहक के लिए कारण लिखें...",
+    "reasonBlurry": "धुंधली / पढ़ने लायक नहीं",
+    "reasonWrongFile": "गलत फ़ाइल अपलोड हुई",
+    "reasonMismatch": "पेज / सेटिंग गलत है",
+    "reasonPayment": "पेमेंट वेरिफाई नहीं हुआ",
+    "rejectedStatus": "रिजेक्ट किया गया",
+    "rejectedBannerTitle": "शॉप एडमिन ने फ़ाइल रिजेक्ट की",
+    "requirePreviewLabel": "हर प्रिंट से पहले एडमिन प्रीव्यू ज़रूरी रखें",
+    "demoPreviewNote": "इस डेमो / रीलोडेड रिकॉर्ड की लाइव फ़ाइल उपलब्ध नहीं है। नई अपलोड की गई PDF और फ़ोटो यहाँ सीधे जांच के लिए दिखेंगी।",
+    "jobVerifiedToast": "फ़ाइल सही पाई गई — प्रिंट के लिए अप्रूव!",
+    "jobRejectedToast": "फ़ाइल रिजेक्ट कर दी गई — ग्राहक को कारण दिखेगा।",
+    "reuploadBtn": "सही फ़ाइल अपलोड करें",
+    "filterRejected": "रिजेक्ट"
   },
   "hinglish": {
     "subtitleCustomer": "Scan • Upload • UPI Pay • Turant Counter Print",
@@ -710,7 +764,34 @@ const QR = (() => {
     "docDeletedEarly": "Document turant erase kar diya gaya!",
     "eraseFullRowLabel": "Time khatam hone par poora job card queue se hatayein",
     "stPrivacy": "Document Privacy & Auto-Erase",
-    "privacyActive": "Auto-erase timer chal raha hai"
+    "privacyActive": "Auto-erase timer chal raha hai",
+    "previewBtn": "Preview",
+    "previewTitle": "Print Se Pehle Document Check Karein",
+    "previewSub": "Print karne se pehle dekhein ki file aur settings sahi hain ya galat.",
+    "verifyPrintBtn": "Sahi Hai — Print Karein",
+    "rejectBtn": "Galat Hai / Reject",
+    "browserPrintBtn": "Browser Print",
+    "openNewTabBtn": "File Kholein",
+    "rotateBtn": "Rotate",
+    "zoomInBtn": "Zoom",
+    "zoomFitBtn": "Fit",
+    "checkReadable": "File clear aur padhne layak hai",
+    "checkSettings": "Pages, copies, color & sides sahi hain",
+    "checkPayment": "Payment / UPI verify kar liya",
+    "rejectReasonLabel": "Reject karne ka kaaran (agar galat ho)",
+    "rejectPlaceholder": "Customer ke liye note likhein...",
+    "reasonBlurry": "Blur / clear nahi hai",
+    "reasonWrongFile": "Galat file upload hui",
+    "reasonMismatch": "Page / setting mismatch",
+    "reasonPayment": "Payment verify nahi hua",
+    "rejectedStatus": "Rejected",
+    "rejectedBannerTitle": "Shop Admin Ne File Reject Ki",
+    "requirePreviewLabel": "Har print se pehle Admin Preview zaroori rakhein",
+    "demoPreviewNote": "Is demo ya reloaded record ki live file saved nahi hai. Nayi uploaded PDF aur photos yahan directly preview ke liye dikhengi.",
+    "jobVerifiedToast": "Verified! Print ke liye approve ho gaya.",
+    "jobRejectedToast": "File reject ho gayi — customer ko kaaran dikhega.",
+    "reuploadBtn": "Sahi File Upload Karein",
+    "filterRejected": "Rejected"
   },
   "bho": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -866,7 +947,34 @@ const QR = (() => {
     "docDeletedEarly": "डॉक्यूमेंट तुरंत मिटा दिहल गइल!",
     "eraseFullRowLabel": "समय खतम पर पूरा जॉब क्यू से हटाईं",
     "stPrivacy": "डॉक्यूमेंट प्राइवेसी आ ऑटो-इरेज़",
-    "privacyActive": "टाइमर चल रहल बा"
+    "privacyActive": "टाइमर चल रहल बा",
+    "previewBtn": "देखीं",
+    "previewTitle": "प्रिंट से पहिले कागज़ जाँचीं",
+    "previewSub": "प्रिंट करे से पहिले देखीं कि फ़ाइल सही बा भा गलत।",
+    "verifyPrintBtn": "सही बा — प्रिंट करीं",
+    "rejectBtn": "गलत बा / हटाईं",
+    "browserPrintBtn": "ब्राउज़र प्रिंट",
+    "openNewTabBtn": "फ़ाइल खोलीं",
+    "rotateBtn": "घुमाईं",
+    "zoomInBtn": "बड़ करीं",
+    "zoomFitBtn": "फ़िट",
+    "checkReadable": "फ़ाइल साफ़ लउकत बा",
+    "checkSettings": "पेज, कॉपी आ रंग सही बा",
+    "checkPayment": "पेमेंट सही बा",
+    "rejectReasonLabel": "रिजेक्ट के कारण (अगर गलत बा)",
+    "rejectPlaceholder": "ग्राहक खातिर कारण लिखीं...",
+    "reasonBlurry": "साफ़ नइखे लउकत",
+    "reasonWrongFile": "गलत फ़ाइल आइल बा",
+    "reasonMismatch": "सेटिंग गलत बा",
+    "reasonPayment": "पेमेंट ना मिलल",
+    "rejectedStatus": "रिजेक्ट भइल",
+    "rejectedBannerTitle": "दुकानदार फ़ाइल रिजेक्ट कइलन",
+    "requirePreviewLabel": "हर प्रिंट से पहिले प्रीव्यू ज़रूरी राखीं",
+    "demoPreviewNote": "ई डेमो रिकॉर्ड के लाइव फ़ाइल नइखे। नयका PDF आ फ़ोटो इहाँ सीधे लउकी।",
+    "jobVerifiedToast": "जाँच सही भइल — प्रिंट चालू!",
+    "jobRejectedToast": "फ़ाइल रिजेक्ट हो गइल।",
+    "reuploadBtn": "सही फ़ाइल भेजीं",
+    "filterRejected": "रिजेक्ट"
   },
   "bn": {
     "subtitleCustomer": "স্ক্যান • আপলোড • UPI পেমেন্ট • দ্রুত প্রিন্ট",
@@ -1022,7 +1130,34 @@ const QR = (() => {
     "docDeletedEarly": "ডকুমেন্ট সাথে সাথে মুছে ফেলা হয়েছে!",
     "eraseFullRowLabel": "সময় শেষ হলে পুরো জব কার্ড কিউ থেকে মুছুন",
     "stPrivacy": "ডকুমেন্ট গোপনীয়তা ও অটো-মুছা",
-    "privacyActive": "অটো-ইরেজ টাইমার চলছে"
+    "privacyActive": "অটো-ইরেজ টাইমার চলছে",
+    "previewBtn": "প্রিভিউ",
+    "previewTitle": "প্রিন্টের আগে ডকুমেন্ট যাচাই করুন",
+    "previewSub": "প্রিন্ট করার আগে ফাইল ও সেটিংস ঠিক আছে কিনা দেখুন।",
+    "verifyPrintBtn": "সঠিক — প্রিন্ট করুন",
+    "rejectBtn": "বাতিল করুন",
+    "browserPrintBtn": "ব্রাউজার প্রিন্ট",
+    "openNewTabBtn": "ফাইল খুলুন",
+    "rotateBtn": "ঘোরান",
+    "zoomInBtn": "জুম",
+    "zoomFitBtn": "ফিট",
+    "checkReadable": "ফাইল পরিষ্কার ও পড়া যাচ্ছে",
+    "checkSettings": "পৃষ্ঠা, কপি ও রং ঠিক আছে",
+    "checkPayment": "পেমেন্ট / UPI যাচাই করা হয়েছে",
+    "rejectReasonLabel": "বাতিলের কারণ (ভুল ফাইল হলে)",
+    "rejectPlaceholder": "গ্রাহকের জন্য কারণ লিখুন...",
+    "reasonBlurry": "ঝাপসা / অস্পষ্ট",
+    "reasonWrongFile": "ভুল ফাইল আপলোড হয়েছে",
+    "reasonMismatch": "সেটিংস মিলছে না",
+    "reasonPayment": "পেমেন্ট যাচাই হয়নি",
+    "rejectedStatus": "বাতিল",
+    "rejectedBannerTitle": "অ্যাডমিন ফাইলটি বাতিল করেছেন",
+    "requirePreviewLabel": "প্রতিটি প্রিন্টের আগে অ্যাডমিন প্রিভিউ বাধ্যতামূলক রাখুন",
+    "demoPreviewNote": "এই ডেমো রেকর্ডের লাইভ ফাইল সংরক্ষিত নেই। নতুন আপলোড করা PDF ও ছবি এখানে সরাসরি দেখা যাবে।",
+    "jobVerifiedToast": "যাচাই সম্পন্ন — প্রিন্টে পাঠানো হয়েছে!",
+    "jobRejectedToast": "ফাইল বাতিল হয়েছে।",
+    "reuploadBtn": "সঠিক ফাইল আপলোড করুন",
+    "filterRejected": "বাতিল"
   },
   "mr": {
     "subtitleCustomer": "स्कॅन • अपलोड • UPI पेमेंट • झटपट प्रिंट",
@@ -1178,7 +1313,34 @@ const QR = (() => {
     "docDeletedEarly": "डॉक्युमेंट लगेच मिटवले गेले!",
     "eraseFullRowLabel": "वेळ संपल्यावर संपूर्ण जॉब कार्ड क्यूमधून काढा",
     "stPrivacy": "डॉक्युमेंट गोपनीयता व ऑटो-इरेझ",
-    "privacyActive": "ऑटो-इरेझ टाइमर सुरू आहे"
+    "privacyActive": "ऑटो-इरेझ टाइमर सुरू आहे",
+    "previewBtn": "प्रिव्ह्यू",
+    "previewTitle": "प्रिंटपूर्वी डॉक्युमेंट तपासा",
+    "previewSub": "प्रिंट करण्यापूर्वी फाइल आणि सेटिंग्ज बरोबर आहेत का ते पहा.",
+    "verifyPrintBtn": "बरोबर आहे — प्रिंट करा",
+    "rejectBtn": "चुकीचे / रिजेक्ट",
+    "browserPrintBtn": "ब्राउझर प्रिंट",
+    "openNewTabBtn": "फाइल उघडा",
+    "rotateBtn": "फिरवा",
+    "zoomInBtn": "झूम",
+    "zoomFitBtn": "फिट",
+    "checkReadable": "फाइल स्पष्ट व वाचण्यायोग्य आहे",
+    "checkSettings": "पाने, प्रती, रंग व बाजू बरोबर आहेत",
+    "checkPayment": "पेमेंट / UPI तपासले आहे",
+    "rejectReasonLabel": "रिजेक्ट करण्याचे कारण",
+    "rejectPlaceholder": "ग्राहकासाठी कारण लिहा...",
+    "reasonBlurry": "अस्पष्ट / धुसर",
+    "reasonWrongFile": "चुकीची फाइल अपलोड झाली",
+    "reasonMismatch": "सेटिंग्ज जुळत नाहीत",
+    "reasonPayment": "पेमेंट तपासलेले नाही",
+    "rejectedStatus": "रिजेक्ट केले",
+    "rejectedBannerTitle": "अॅडमिनने फाइल रिजेक्ट केली",
+    "requirePreviewLabel": "प्रत्येक प्रिंटपूर्वी अॅडमिन प्रिव्ह्यू आवश्यक ठेवा",
+    "demoPreviewNote": "या डेमो रेकॉर्डची लाइव्ह फाइल उपलब्ध नाही. नवीन अपलोड केलेल्या PDF व फोटो येथे थेट दिसतील.",
+    "jobVerifiedToast": "तपासणी पूर्ण — प्रिंटसाठी मंजूर!",
+    "jobRejectedToast": "फाइल रिजेक्ट केली आहे.",
+    "reuploadBtn": "योग्य फाइल अपलोड करा",
+    "filterRejected": "रिजेक्ट"
   },
   "ta": {
     "subtitleCustomer": "ஸ்கேன் • பதிவேற்றம் • UPI பணம் • உடனடி அச்சு",
@@ -1334,7 +1496,34 @@ const QR = (() => {
     "docDeletedEarly": "ஆவணம் உடனடியாக அழிக்கப்பட்டது!",
     "eraseFullRowLabel": "நேரம் முடிந்ததும் முழு பதிவையும் வரிசையிலிருந்து நீக்கு",
     "stPrivacy": "ஆவண தனியுரிமை & தானியங்கி அழிப்பு",
-    "privacyActive": "தானியங்கி அழிப்பு நேரம் இயங்குகிறது"
+    "privacyActive": "தானியங்கி அழிப்பு நேரம் இயங்குகிறது",
+    "previewBtn": "முன்னோட்டம்",
+    "previewTitle": "அச்சுக்கு முன் ஆவணத்தைச் சரிபார்க்கவும்",
+    "previewSub": "அச்சிடுவதற்கு முன் கோப்பும் அமைப்புகளும் சரியாக உள்ளதா எனப் பார்க்கவும்.",
+    "verifyPrintBtn": "சரி — அச்சிடு",
+    "rejectBtn": "நிராகரி",
+    "browserPrintBtn": "உலாவி அச்சு",
+    "openNewTabBtn": "கோப்பைத் திற",
+    "rotateBtn": "சுழற்று",
+    "zoomInBtn": "பெரிதாக்கு",
+    "zoomFitBtn": "பொருத்து",
+    "checkReadable": "கோப்பு தெளிவாக உள்ளது",
+    "checkSettings": "பக்கங்கள், நகல்கள், நிறம் சரி",
+    "checkPayment": "கட்டணம் / UPI சரிபார்க்கப்பட்டது",
+    "rejectReasonLabel": "நிராகரிப்பு காரணம்",
+    "rejectPlaceholder": "வாடிக்கையாளருக்கான குறிப்பு...",
+    "reasonBlurry": "மங்கலாக உள்ளது",
+    "reasonWrongFile": "தவறான கோப்பு",
+    "reasonMismatch": "அமைப்புகள் பொருந்தவில்லை",
+    "reasonPayment": "கட்டணம் சரிபார்க்கப்படவில்லை",
+    "rejectedStatus": "நிராகரிக்கப்பட்டது",
+    "rejectedBannerTitle": "நிர்வாகி கோப்பை நிராகரித்தார்",
+    "requirePreviewLabel": "ஒவ்வொரு அச்சுக்கும் முன் நிர்வாகி முன்னோட்டம் அவசியம்",
+    "demoPreviewNote": "இந்த டெமோ பதிவின் நேரடி கோப்பு சேமிக்கப்படவில்லை. புதிதாகப் பதிவேற்றும் PDF மற்றும் படங்கள் இங்கே தோன்றும்.",
+    "jobVerifiedToast": "சரிபார்க்கப்பட்டது — அச்சுக்கு அனுப்பப்பட்டது!",
+    "jobRejectedToast": "கோப்பு நிராகரிக்கப்பட்டது.",
+    "reuploadBtn": "சரியான கோப்பைப் பதிவேற்றுக",
+    "filterRejected": "நிராகரிக்கப்பட்டது"
   },
   "gu": {
     "subtitleCustomer": "સ્કેન • અપલોડ • UPI પેમેન્ટ • ઝડપી પ્રિન્ટ",
@@ -1490,7 +1679,34 @@ const QR = (() => {
     "docDeletedEarly": "ડોક્યુમેન્ટ તરત જ ભૂંસાઈ ગયું!",
     "eraseFullRowLabel": "સમય પૂરો થાય ત્યારે આખું જોબ કાર્ડ ક્યૂમાંથી હટાવો",
     "stPrivacy": "ડોક્યુમેન્ટ પ્રાઈવસી & ઓટો-ઇરેઝ",
-    "privacyActive": "ઓટો-ઇરેઝ ટાઈમર ચાલુ છે"
+    "privacyActive": "ઓટો-ઇરેઝ ટાઈમર ચાલુ છે",
+    "previewBtn": "પ્રીવ્યૂ",
+    "previewTitle": "પ્રિન્ટ પહેલા ડોક્યુમેન્ટ ચકાસો",
+    "previewSub": "પ્રિન્ટ કરતાં પહેલાં ફાઈલ અને સેટિંગ્સ સાચાં છે કે નહીં તે જુઓ.",
+    "verifyPrintBtn": "સાચું છે — પ્રિન્ટ કરો",
+    "rejectBtn": "ખોટું / રિજેક્ટ",
+    "browserPrintBtn": "બ્રાઉઝર પ્રિન્ટ",
+    "openNewTabBtn": "ફાઈલ ખોલો",
+    "rotateBtn": "ફેરવો",
+    "zoomInBtn": "ઝૂમ",
+    "zoomFitBtn": "ફિટ",
+    "checkReadable": "ફાઈલ સ્પષ્ટ અને વાંચી શકાય તેવી છે",
+    "checkSettings": "પેજ, કોપી, રંગ અને સાઈડ સાચાં છે",
+    "checkPayment": "પેમેન્ટ / UPI ચકાસ્યું છે",
+    "rejectReasonLabel": "રિજેક્ટ કરવાનું કારણ",
+    "rejectPlaceholder": "ગ્રાહક માટે કારણ લખો...",
+    "reasonBlurry": "ઝાંખું / અસ્પષ્ટ",
+    "reasonWrongFile": "ખોટી ફાઈલ અપલોડ થઈ",
+    "reasonMismatch": "સેટિંગ્સ મેળ ખાતી નથી",
+    "reasonPayment": "પેમેન્ટ ચકાસાયું નથી",
+    "rejectedStatus": "રિજેક્ટ કર્યું",
+    "rejectedBannerTitle": "એડમિને ફાઈલ રિજેક્ટ કરી",
+    "requirePreviewLabel": "દરેક પ્રિન્ટ પહેલા એડમિન પ્રીવ્યૂ ફરજિયાત રાખો",
+    "demoPreviewNote": "આ ડેમો રેકોર્ડની લાઈવ ફાઈલ ઉપલબ્ધ નથી. નવી અપલોડ કરેલી PDF અને ફોટા અહીં સીધા દેખાશે.",
+    "jobVerifiedToast": "ચકાસણી પૂર્ણ — પ્રિન્ટ માટે મંજૂર!",
+    "jobRejectedToast": "ફાઈલ રિજેક્ટ થઈ છે.",
+    "reuploadBtn": "સાચી ફાઈલ અપલોડ કરો",
+    "filterRejected": "રિજેક્ટ"
   },
   "te": {
     "subtitleCustomer": "స్కాన్ • అప్‌లోడ్ • UPI పేమెంట్ • తక్షణ ప్రింట్",
@@ -1646,7 +1862,34 @@ const QR = (() => {
     "docDeletedEarly": "డాక్యుమెంట్ వెంటనే తొలగించబడింది!",
     "eraseFullRowLabel": "సమయం ముగియగానే పూర్తి జాబ్ కార్డును క్యూ నుండి తొలగించు",
     "stPrivacy": "డాక్యుమెంట్ గోప్యత & ఆటో-ఎరేజ్",
-    "privacyActive": "ఆటో-ఎరేజ్ టైమర్ నడుస్తోంది"
+    "privacyActive": "ఆటో-ఎరేజ్ టైమర్ నడుస్తోంది",
+    "previewBtn": "ప్రివ్యూ",
+    "previewTitle": "ప్రింట్‌కు ముందు డాక్యుమెంట్ తనిఖీ చేయండి",
+    "previewSub": "ప్రింట్ చేసే ముందు ఫైల్ మరియు సెట్టింగ్‌లు సరైనవో లేదో చూడండి.",
+    "verifyPrintBtn": "సరైనదే — ప్రింట్ చేయి",
+    "rejectBtn": "తిరస్కరించు",
+    "browserPrintBtn": "బ్రౌజర్ ప్రింట్",
+    "openNewTabBtn": "ఫైల్ తెరవండి",
+    "rotateBtn": "తిప్పు",
+    "zoomInBtn": "జూమ్",
+    "zoomFitBtn": "ఫిట్",
+    "checkReadable": "ఫైల్ స్పష్టంగా చదవగలిగేలా ఉంది",
+    "checkSettings": "పేజీలు, కాపీలు, రంగు సరిపోయాయి",
+    "checkPayment": "పేమెంట్ / UPI నిర్ధారించబడింది",
+    "rejectReasonLabel": "తిరస్కరణ కారణం",
+    "rejectPlaceholder": "కస్టమర్ కోసం కారణం రాయండి...",
+    "reasonBlurry": "మసకగా ఉంది",
+    "reasonWrongFile": "తప్పు ఫైల్ అప్‌లోడ్ అయింది",
+    "reasonMismatch": "సెట్టింగ్‌లు సరిపోలలేదు",
+    "reasonPayment": "పేమెంట్ నిర్ధారించబడలేదు",
+    "rejectedStatus": "తిరస్కరించబడింది",
+    "rejectedBannerTitle": "షాప్ అడ్మిన్ ఫైల్‌ను తిరస్కరించారు",
+    "requirePreviewLabel": "ప్రతి ప్రింట్‌కు ముందు అడ్మిన్ ప్రివ్యూ తప్పనిసరి",
+    "demoPreviewNote": "ఈ డెమో రికార్డుకు లైవ్ ఫైల్ లేదు. కొత్తగా అప్‌లోడ్ చేసిన PDF మరియు ఫోటోలు ఇక్కడ నేరుగా కనిపిస్తాయి.",
+    "jobVerifiedToast": "ధృవీకరించబడింది — ప్రింట్‌కు ఆమోదం!",
+    "jobRejectedToast": "ఫైల్ తిరస్కరించబడింది.",
+    "reuploadBtn": "సరైన ఫైల్ అప్‌లోడ్ చేయండి",
+    "filterRejected": "తిరస్కరించినవి"
   },
   "kn": {
     "subtitleCustomer": "ಸ್ಕ್ಯಾನ್ • ಅಪ್‌ಲೋಡ್ • UPI ಪಾವತಿ • ತಕ್ಷಣ ಪ್ರಿಂಟ್",
@@ -1802,7 +2045,34 @@ const QR = (() => {
     "docDeletedEarly": "ಡಾಕ್ಯುಮೆಂಟ್ ತಕ್ಷಣ ಅಳಿಸಲಾಗಿದೆ!",
     "eraseFullRowLabel": "ಸಮಯ ಮುಗಿದಾಗ ಸಂಪೂರ್ಣ ಜಾಬ್ ಕಾರ್ಡ್ ತೆಗೆದುಹಾಕಿ",
     "stPrivacy": "ಡಾಕ್ಯುಮೆಂಟ್ ಗೌಪ್ಯತೆ & ಸ್ವಯಂ-ಅಳಿಕೆ",
-    "privacyActive": "ಸ್ವಯಂ-ಅಳಿಕೆ ಟೈಮರ್ ಚಾಲನೆಯಲ್ಲಿದೆ"
+    "privacyActive": "ಸ್ವಯಂ-ಅಳಿಕೆ ಟೈಮರ್ ಚಾಲನೆಯಲ್ಲಿದೆ",
+    "previewBtn": "ಪೂರ್ವವೀಕ್ಷಣೆ",
+    "previewTitle": "ಪ್ರಿಂಟ್‌ಗೂ ಮುನ್ನ ದಾಖಲೆ ಪರಿಶೀಲಿಸಿ",
+    "previewSub": "ಪ್ರಿಂಟ್ ಮಾಡುವ ಮೊದಲು ಫೈಲ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್ಸ್ ಸರಿಯಾಗಿವೆಯೇ ಎಂದು ನೋಡಿ.",
+    "verifyPrintBtn": "ಸರಿಯಾಗಿದೆ — ಪ್ರಿಂಟ್ ಮಾಡಿ",
+    "rejectBtn": "ತಿರಸ್ಕರಿಸಿ",
+    "browserPrintBtn": "ಬ್ರೌಸರ್ ಪ್ರಿಂಟ್",
+    "openNewTabBtn": "ಫೈಲ್ ತೆರೆಯಿರಿ",
+    "rotateBtn": "ತಿರುಗಿಸಿ",
+    "zoomInBtn": "ಜೂಮ್",
+    "zoomFitBtn": "ಫಿಟ್",
+    "checkReadable": "ಫೈಲ್ ಸ್ಪಷ್ಟವಾಗಿದೆ",
+    "checkSettings": "ಪುಟಗಳು, ಪ್ರತಿಗಳು, ಬಣ್ಣ ಸರಿಯಾಗಿವೆ",
+    "checkPayment": "ಪಾವತಿ / UPI ಪರಿಶೀಲಿಸಲಾಗಿದೆ",
+    "rejectReasonLabel": "ತಿರಸ್ಕರಿಸುವ ಕಾರಣ",
+    "rejectPlaceholder": "ಗ್ರಾಹಕರಿಗೆ ಕಾರಣ ಬರೆಯಿರಿ...",
+    "reasonBlurry": "ಮಸುಕಾಗಿದೆ / ಸ್ಪಷ್ಟವಿಲ್ಲ",
+    "reasonWrongFile": "ತಪ್ಪು ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಆಗಿದೆ",
+    "reasonMismatch": "ಸೆಟ್ಟಿಂಗ್ಸ್ ಹೊಂದುತ್ತಿಲ್ಲ",
+    "reasonPayment": "ಪಾವತಿ ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ",
+    "rejectedStatus": "ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+    "rejectedBannerTitle": "ಅಡ್ಮಿನ್ ಫೈಲ್ ತಿರಸ್ಕರಿಸಿದ್ದಾರೆ",
+    "requirePreviewLabel": "ಪ್ರತಿ ಪ್ರಿಂಟ್‌ಗೂ ಮುನ್ನ ಅಡ್ಮಿನ್ ಪೂರ್ವವೀಕ್ಷಣೆ ಕಡ್ಡಾಯ",
+    "demoPreviewNote": "ಈ ಡೆಮೊ ದಾಖಲೆಯ ಲೈವ್ ಫೈಲ್ ಲಭ್ಯವಿಲ್ಲ. ಹೊಸದಾಗಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ PDF ಮತ್ತು ಫೋಟೋಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
+    "jobVerifiedToast": "ಪರಿಶೀಲನೆ ಪೂರ್ಣ — ಪ್ರಿಂಟ್‌ಗೆ ಅನುಮೋದನೆ!",
+    "jobRejectedToast": "ಫೈಲ್ ತಿರಸ್ಕರಿಸಲಾಗಿದೆ.",
+    "reuploadBtn": "ಸರಿಯಾದ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "filterRejected": "ತಿರಸ್ಕೃತ"
   },
   "ml": {
     "subtitleCustomer": "സ്കാൻ • അപ്‌ലോഡ് • UPI പേയ്‌മെന്റ് • ഉടൻ പ്രിന്റ്",
@@ -1958,7 +2228,34 @@ const QR = (() => {
     "docDeletedEarly": "ഡോക്യുമെന്റ് ഉടൻ മായ്ക്കപ്പെട്ടു!",
     "eraseFullRowLabel": "സമയം കഴിയുമ്പോൾ മുഴുവൻ ജോബ് കാർഡും ക്യൂവിൽ നിന്ന് നീക്കം ചെയ്യുക",
     "stPrivacy": "ഡോക്യുമെന്റ് സ്വകാര്യത & ഓട്ടോ-ഇറേസ്",
-    "privacyActive": "ഓട്ടോ-ഇറേസ് ടൈമർ പ്രവർത്തിക്കുന്നു"
+    "privacyActive": "ഓട്ടോ-ഇറേസ് ടൈമർ പ്രവർത്തിക്കുന്നു",
+    "previewBtn": "പ്രിവ്യൂ",
+    "previewTitle": "പ്രിന്റിന് മുമ്പ് രേഖ പരിശോധിക്കുക",
+    "previewSub": "പ്രിന്റ് ചെയ്യുന്നതിന് മുമ്പ് ഫയലും സെറ്റിംഗുകളും ശരിയാണോ എന്ന് പരിശോധിക്കുക.",
+    "verifyPrintBtn": "ശരിയാണ് — പ്രിന്റ് ചെയ്യുക",
+    "rejectBtn": "നിരസിക്കുക",
+    "browserPrintBtn": "ബ്രൗസർ പ്രിന്റ്",
+    "openNewTabBtn": "ഫയൽ തുറക്കുക",
+    "rotateBtn": "കറക്കുക",
+    "zoomInBtn": "സൂം",
+    "zoomFitBtn": "ഫിറ്റ്",
+    "checkReadable": "ഫയൽ വ്യക്തമായി വായിക്കാം",
+    "checkSettings": "പേജുകൾ, പകർപ്പുകൾ, നിറം ശരിയാണ്",
+    "checkPayment": "പേയ്‌മെന്റ് / UPI പരിശോധിച്ചു",
+    "rejectReasonLabel": "നിരസിക്കാനുള്ള കാരണം",
+    "rejectPlaceholder": "ഉപഭോക്താവിന് കുറിപ്പ്...",
+    "reasonBlurry": "മങ്ങിയത് / വ്യക്തമല്ല",
+    "reasonWrongFile": "തെറ്റായ ഫയൽ",
+    "reasonMismatch": "സെറ്റിംഗുകൾ പൊരുത്തപ്പെടുന്നില്ല",
+    "reasonPayment": "പേയ്‌മെന്റ് സ്ഥിരീകരിച്ചിട്ടില്ല",
+    "rejectedStatus": "നിരസിച്ചു",
+    "rejectedBannerTitle": "അഡ്മിൻ ഫയൽ നിരസിച്ചു",
+    "requirePreviewLabel": "ഓരോ പ്രിന്റിനും മുമ്പ് അഡ്മിൻ പ്രിവ്യൂ നിർബന്ധമാക്കുക",
+    "demoPreviewNote": "ഈ ഡെമോ റെക്കോർഡിന്റെ ലൈവ് ഫയൽ ലഭ്യമല്ല. പുതുതായി അപ്‌ലോഡ് ചെയ്യുന്ന PDF-ഉം ഫോട്ടോകളും ഇവിടെ കാണാം.",
+    "jobVerifiedToast": "പരിശോധന പൂർത്തിയായി — പ്രിന്റിന് അനുമതി!",
+    "jobRejectedToast": "ഫയൽ നിരസിച്ചു.",
+    "reuploadBtn": "ശരിയായ ഫയൽ അപ്‌ലോഡ് ചെയ്യുക",
+    "filterRejected": "നിരസിച്ചത്"
   }
 };
 
@@ -1990,6 +2287,7 @@ const QR = (() => {
       lastTokenNumber: 103,
       enableRandomUpi: true,
       eraseFullRowOnExpire: false,
+      requirePreviewBeforePrint: true,
       bulkEnabled: true,
       autoApproveEnabled: true,
       chimeEnabled: true,
@@ -2093,6 +2391,12 @@ const QR = (() => {
       utrInput: "",
       // Receipt modal
       receiptJobId: null,
+      // Admin Pre-Print Preview & Verification modal
+      previewJobId: null,
+      previewRotate: 0,
+      previewZoom: false,
+      previewRejectReason: "",
+      previewChecks: { readable: false, settings: false, payment: false },
       // Admin filter
       queueFilter: "all"
     };
@@ -2150,7 +2454,69 @@ const QR = (() => {
       return h > 0 ? `${h}:${pad(m)}:${pad(s)}` : `${pad(m)}:${pad(s)}`;
     }
 
+
+    // In-memory Blob URL store for instant PDF/image preview (revoked on auto-erase!)
+    const LIVE_FILES = new Map();
+    function getJobPreviewSrc(job) {
+      if (!job || job.doc_erased) return null;
+      const live = LIVE_FILES.get(job.id);
+      if (live && live.url) return { url: live.url, type: job.file_type || (live.mime === "application/pdf" ? "PDF" : "IMAGE"), mime: live.mime };
+      if (job.file_data) {
+        const isPdf = String(job.file_data).startsWith("data:application/pdf") || job.file_type === "PDF";
+        return { url: job.file_data, type: isPdf ? "PDF" : "IMAGE", mime: isPdf ? "application/pdf" : (job.file_mime || "image/png") };
+      }
+      return null;
+    }
+    function openAdminPreview(jobId) {
+      state.previewJobId = jobId;
+      state.previewRotate = 0;
+      state.previewZoom = false;
+      state.previewRejectReason = "";
+      state.previewChecks = { readable: false, settings: false, payment: false };
+      render();
+    }
+    function approveVerifiedJob(jobId) {
+      const j = state.jobs.find(x => x.id === jobId);
+      if (!j || j.doc_erased) return;
+      j.status = j.payment_status === "Paid" ? "Printed & Paid" : "Printed";
+      j.verified_before_print = true;
+      j.reject_reason = null;
+      j.reviewed_at = new Date().toISOString();
+      state.previewJobId = null;
+      saveAll(); render();
+      showToast(`${t("jobVerifiedToast")} (#${j.id})`, "success");
+    }
+    function rejectJobFromPreview(jobId, reason) {
+      const j = state.jobs.find(x => x.id === jobId);
+      if (!j) return;
+      j.status = "Rejected";
+      j.reject_reason = String(reason || "").trim() || t("reasonWrongFile");
+      j.reviewed_at = new Date().toISOString();
+      state.previewJobId = null;
+      state.previewRejectReason = "";
+      saveAll(); render();
+      showToast(`${t("jobRejectedToast")} (#${j.id})`, "error");
+    }
+    function printJobInBrowser(job) {
+      const prev = getJobPreviewSrc(job);
+      if (!prev) return;
+      const w = window.open("", "_blank", "width=900,height=700");
+      if (!w) { window.open(prev.url, "_blank"); return; }
+      const escTitle = String(job.id || "Print").replace(/[<>"]/g, "");
+      if (prev.type === "IMAGE") {
+        w.document.write(`<!DOCTYPE html><html><head><title>Print #${escTitle}</title></head><body style="margin:0;display:flex;justify-content:center;align-items:center;min-height:100vh;"><img src="${prev.url}" style="max-width:100%;max-height:100vh;object-fit:contain;" onload="window.focus();window.print();" /></body></html>`);
+      } else {
+        w.document.write(`<!DOCTYPE html><html><head><title>Print #${escTitle}</title></head><body style="margin:0;"><iframe src="${prev.url}" style="border:0;width:100vw;height:100vh;" onload="setTimeout(()=>{try{this.contentWindow.focus();this.contentWindow.print();}catch(e){}},350);"></iframe></body></html>`);
+      }
+      w.document.close();
+    }
+
     function eraseJobDocFields(job, nowIso) {
+      const live = LIVE_FILES.get(job.id);
+      if (live && live.url && typeof URL !== "undefined" && URL.revokeObjectURL) {
+        try { URL.revokeObjectURL(live.url); } catch {}
+      }
+      LIVE_FILES.delete(job.id);
       job.doc_erased = true;
       job.erased_at = nowIso;
       job.file_data = null;
@@ -2378,7 +2744,7 @@ const QR = (() => {
       state.settings.lastTokenNumber = Number(state.settings.lastTokenNumber || 103) + 1;
       const tokenId = `MOONYMANISH-${state.settings.lastTokenNumber}`;
       const isUpi = state.payMethod === "upi";
-      const autoApproved = isUpi && state.settings.autoApproveEnabled && state.colorMode === "bw" && p.totalSheets <= 10 && p.total <= 50;
+      const autoApproved = !state.settings.requirePreviewBeforePrint && isUpi && state.settings.autoApproveEnabled && state.colorMode === "bw" && p.totalSheets <= 10 && p.total <= 50;
       const newJob = {
         id: tokenId,
         customer_name: state.customerName.trim() || "Walk-in Customer",
@@ -2405,6 +2771,16 @@ const QR = (() => {
         file_data: (state.filePreview && state.filePreview.length < 400000) ? state.filePreview : null,
         created_at: new Date().toISOString()
       };
+      if (state.file && typeof URL !== "undefined" && URL.createObjectURL) {
+        try {
+          LIVE_FILES.set(tokenId, {
+            url: URL.createObjectURL(state.file),
+            mime: state.file.type || (newJob.file_type === "PDF" ? "application/pdf" : "image/png"),
+            name: state.file.name,
+            size: state.file.size
+          });
+        } catch {}
+      }
       state.jobs.unshift(newJob);
       state.myTokens = [tokenId, ...state.myTokens.filter(x => x !== tokenId)].slice(0, 6);
       state.trackedJobId = tokenId;
@@ -2498,6 +2874,7 @@ const QR = (() => {
       wallet: s => icon('<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>', s),
       file: s => icon('<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/>', s),
       trash: s => icon('<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>', s),
+      eye: s => icon('<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>', s),
       receipt: s => icon('<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M14 8H8"/><path d="M16 12H8"/>', s)
     };
 
@@ -2590,7 +2967,8 @@ const QR = (() => {
           <div style="text-align:center;" class="stack">
             <div style="width:52px;height:52px;border-radius:999px;background:var(--success);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto;">${IC.check(26)}</div>
             <div><span class="badge badge-custom mono" style="padding:5px 12px;font-size:12px;">${esc(t("tokenLabel"))}: #${esc(job.id)}</span></div>
-            <h2 style="margin:0;font-size:20px;font-weight:800;">${esc(isPrinted ? t("statusReady") : job.status === "Printing..." ? t("statusPrinting") : t("statusReceived"))}</h2>
+            <h2 style="margin:0;font-size:20px;font-weight:800;">${esc(job.status === "Rejected" ? t("rejectedBannerTitle") : isPrinted ? t("statusReady") : job.status === "Printing..." ? t("statusPrinting") : t("statusReceived"))}</h2>
+            ${job.status === "Rejected" ? `<div class="rejected-box stack" style="gap:6px;text-align:left;"><strong>❌ ${esc(t("rejectedBannerTitle"))}</strong>${job.reject_reason ? `<div style="font-size:12px;">${esc(job.reject_reason)}</div>` : ""}<div><button type="button" id="btn-reupload" class="btn-primary btn-sm">${esc(t("reuploadBtn"))}</button></div></div>` : ""}
             <p class="muted" style="margin:0;">${esc(job.file_name)} • ${job.pages}${esc(t("pagesShort"))} × ${job.copies}${esc(t("copiesShort"))} • ${job.color_mode.toUpperCase()} • ₹${job.total_price}</p>
           </div>
           <div class="sub-box stack">
@@ -2869,6 +3247,92 @@ const QR = (() => {
       `;
     }
 
+
+    function renderPreviewModal() {
+      if (!state.previewJobId) return "";
+      const job = state.jobs.find(j => j.id === state.previewJobId);
+      if (!job) return "";
+      const prev = getJobPreviewSrc(job);
+      const isPaid = job.payment_status === "Paid";
+      const isErased = !!job.doc_erased;
+      const expMs = job.expires_at ? new Date(job.expires_at).getTime() : 0;
+      const reasons = ["reasonBlurry", "reasonWrongFile", "reasonMismatch", "reasonPayment"];
+      return `
+        <div class="modal-backdrop">
+          <div class="modal modal-lg">
+            <div class="modal-head">
+              <div class="min-w-0">
+                <div class="row" style="flex-wrap:wrap;gap:6px;">
+                  <strong class="mono" style="color:var(--primary);font-size:12px;">#${esc(job.id)}</strong>
+                  <h3>${esc(t("previewTitle"))}</h3>
+                </div>
+                <p class="muted truncate" style="margin:3px 0 0;">${esc(job.file_name)} • ${esc(job.customer_name)}${job.customer_phone ? " • " + esc(job.customer_phone) : ""}</p>
+              </div>
+              <button id="btn-close-preview" class="btn-ghost btn-sm">${IC.x(15)}</button>
+            </div>
+            <div class="modal-body">
+              <div class="row-between">
+                <div class="spec-chips">
+                  <span class="spec-chip">${job.pages}${esc(t("pagesShort"))} × ${job.copies}${esc(t("copiesShort"))}</span>
+                  <span class="spec-chip">${job.color_mode.toUpperCase()}</span>
+                  <span class="spec-chip">${job.sides === "double" ? esc(t("doubleSide")) : esc(t("singleSide"))}</span>
+                  <span class="badge ${isPaid ? "badge-paid" : "badge-unpaid"}">${isPaid ? esc(t("paid")) : esc(t("unpaid"))} • ₹${job.total_price}</span>
+                  ${job.upi_id ? `<span class="spec-chip mono">${esc(job.upi_id)}</span>` : ""}
+                  ${!isErased && expMs ? `<span class="spec-chip mono">⏱ <span data-countdown="${esc(job.id)}" data-exp="${expMs}">${formatRemaining(Math.max(0, expMs - Date.now()))}</span></span>` : ""}
+                </div>
+                ${prev && prev.type === "IMAGE" ? `<div class="row">
+                  <button type="button" id="btn-prev-rotate" class="btn-ghost btn-sm">↻ ${esc(t("rotateBtn"))}</button>
+                  <button type="button" id="btn-prev-zoom" class="btn-ghost btn-sm">${esc(state.previewZoom ? t("zoomFitBtn") : t("zoomInBtn"))}</button>
+                </div>` : ""}
+                ${prev && prev.type === "PDF" ? `<a href="${esc(prev.url)}" target="_blank" rel="noopener" class="btn-link btn-ghost btn-sm">${esc(t("openNewTabBtn"))} ↗</a>` : ""}
+              </div>
+
+              <div class="preview-stage">
+                ${isErased ? `
+                  <div style="text-align:center;padding:24px;" class="stack">
+                    <strong style="color:var(--success);font-size:14px;">🔒 ${esc(t("docErasedTitle"))}</strong>
+                    <span class="muted">${esc(t("docErasedSub"))}</span>
+                  </div>
+                ` : prev && prev.type === "IMAGE" ? `
+                  <img src="${prev.url}" alt="${esc(job.file_name)}" class="${state.previewZoom ? "zoomed" : ""}" style="transform:rotate(${state.previewRotate}deg);" />
+                ` : prev && prev.type === "PDF" ? `
+                  <iframe src="${prev.url}" title="${esc(job.file_name)}"></iframe>
+                ` : `
+                  <div style="text-align:center;max-width:420px;padding:20px;" class="stack">
+                    <div class="dropzone-icon" style="margin:0 auto;">${IC.file(22)}</div>
+                    <strong style="font-size:14px;">${esc(job.file_name)}</strong>
+                    <span class="muted">${esc(t("demoPreviewNote"))}</span>
+                  </div>
+                `}
+              </div>
+
+              <div class="checklist-box">
+                <label class="check-row"><input type="checkbox" data-pcheck="readable" ${state.previewChecks.readable ? "checked" : ""} /><span>${esc(t("checkReadable"))}</span></label>
+                <label class="check-row"><input type="checkbox" data-pcheck="settings" ${state.previewChecks.settings ? "checked" : ""} /><span>${esc(t("checkSettings"))}</span></label>
+                <label class="check-row"><input type="checkbox" data-pcheck="payment" ${state.previewChecks.payment ? "checked" : ""} /><span>${esc(t("checkPayment"))}</span></label>
+              </div>
+
+              <div class="stack" style="gap:6px;">
+                <label class="label" style="margin:0;">${esc(t("rejectReasonLabel"))}</label>
+                <div class="ret-pills">
+                  ${reasons.map(rk => `<button type="button" data-rej-chip="${esc(t(rk))}" class="btn-ghost btn-sm">${esc(t(rk))}</button>`).join("")}
+                </div>
+                <input id="inp-reject-reason" class="input" value="${esc(state.previewRejectReason)}" placeholder="${esc(t("rejectPlaceholder"))}" />
+              </div>
+
+              <div class="row-between" style="padding-top:10px;border-top:1px solid var(--border);">
+                <button type="button" id="btn-prev-reject" class="btn-danger">✕ ${esc(t("rejectBtn"))}</button>
+                <div class="row" style="flex-wrap:wrap;">
+                  ${prev ? `<button type="button" id="btn-prev-browser-print" class="btn-ghost">${esc(t("browserPrintBtn"))}</button>` : ""}
+                  <button type="button" id="btn-prev-approve" ${isErased ? "disabled style='opacity:.45;cursor:not-allowed;'" : ""} class="btn-success">✓ ${esc(t("verifyPrintBtn"))}</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     function renderQueueView() {
       const pending = state.jobs.filter(j => j.status === "Pending Approval").length;
       const printed = state.jobs.filter(j => j.status === "Printed" || j.status === "Printed & Paid").length;
@@ -2878,6 +3342,7 @@ const QR = (() => {
         if (state.queueFilter === "pending") return j.status === "Pending Approval";
         if (state.queueFilter === "printing") return j.status === "Printing...";
         if (state.queueFilter === "printed") return j.status === "Printed" || j.status === "Printed & Paid";
+        if (state.queueFilter === "rejected") return j.status === "Rejected";
         return true;
       });
       return `
@@ -2891,7 +3356,7 @@ const QR = (() => {
           <div class="admin-grid">
             <div class="card stack">
               <div class="row-between">
-                <div class="row">${["all", "pending", "printing", "printed"].map(f => `<button data-filter="${f}" class="tab-btn btn-sm ${state.queueFilter === f ? "active" : ""}">${esc(t(f))}</button>`).join("")}</div>
+                <div class="row">${["all", "pending", "printing", "printed", "rejected"].map(f => `<button data-filter="${f}" class="tab-btn btn-sm ${state.queueFilter === f ? "active" : ""}">${esc(f === "rejected" ? t("filterRejected") : t(f))}</button>`).join("")}</div>
                 <div class="row" style="flex-wrap:wrap;">
                   <button id="btn-sim-job" class="btn-primary btn-sm">${esc(t("simulateJob"))}</button>
                   <button id="btn-export-csv" class="btn-ghost btn-sm">${esc(t("exportCsv"))}</button>
@@ -2905,7 +3370,7 @@ const QR = (() => {
                     <div class="min-w-0 stack" style="gap:4px;">
                       <div class="row" style="flex-wrap:wrap;">
                         <strong class="mono" style="color:var(--primary);font-size:12px;">#${esc(j.id)}</strong>
-                        <span class="badge ${isPrinted ? "badge-paid" : "badge-pending"}">${esc(j.status)}</span>
+                        <span class="badge ${isPrinted ? "badge-paid" : "badge-pending"}">${esc(j.status === "Rejected" ? t("rejectedStatus") : j.status)}</span>
                         <span class="badge ${isPaid ? "badge-paid" : "badge-unpaid"}">${isPaid ? esc(t("paid")) : esc(t("unpaid"))} • ₹${j.total_price}</span>
                         ${j.doc_erased ? `<span class="badge badge-shop">🔒 ${esc(t("docErasedTitle"))}</span>` : j.expires_at ? `<span class="badge badge-pending mono">⏱ <span data-countdown="${esc(j.id)}" data-exp="${new Date(j.expires_at).getTime()}">${formatRemaining(Math.max(0, new Date(j.expires_at).getTime() - Date.now()))}</span></span>` : ""}
                       </div>
@@ -2913,6 +3378,7 @@ const QR = (() => {
                       <div class="muted">${j.pages}${esc(t("pagesShort"))} × ${j.copies}${esc(t("copiesShort"))} • ${j.color_mode.toUpperCase()} • ${j.sides}${j.upi_id ? ` • <span class="mono">${esc(j.upi_id)}</span>` : ""}</div>
                     </div>
                     <div class="row shrink-0" style="flex-wrap:wrap;">
+                      <button data-preview-job="${esc(j.id)}" class="btn-ghost btn-sm" style="border-color:var(--primary);color:var(--primary);">${IC.eye(13)}<span>${esc(t("previewBtn"))}</span></button>
                       ${!isPrinted ? `<button data-print-job="${esc(j.id)}" class="btn-primary btn-sm">${esc(t("approvePrint"))}</button>` : ""}
                       ${!isPaid ? `<button data-pay-job="${esc(j.id)}" class="btn-success btn-sm">${esc(t("markPaid"))}</button>` : ""}
                       <button data-open-receipt="${esc(j.id)}" class="btn-ghost btn-sm">${IC.receipt(13)}</button>
@@ -2933,6 +3399,7 @@ const QR = (() => {
               </div>
               <label class="row" style="font-size:12px;font-weight:600;cursor:pointer;"><input name="enableRandomUpi" type="checkbox" ${state.settings.enableRandomUpi ? "checked" : ""} /><span>${esc(t("enableRandomUpi"))}</span></label>
               <label class="row" style="font-size:12px;font-weight:600;cursor:pointer;"><input name="eraseFullRowOnExpire" type="checkbox" ${state.settings.eraseFullRowOnExpire ? "checked" : ""} /><span>${esc(t("eraseFullRowLabel"))}</span></label>
+              <label class="row" style="font-size:12px;font-weight:600;cursor:pointer;"><input name="requirePreviewBeforePrint" type="checkbox" ${state.settings.requirePreviewBeforePrint ? "checked" : ""} /><span>${esc(t("requirePreviewLabel"))}</span></label>
               <div><label class="label">${esc(t("upiPoolLabel"))}</label><textarea name="upiPool" rows="4" class="textarea mono">${esc((state.settings.upiPool || []).join("\n"))}</textarea><div class="muted" style="margin-top:4px;">${esc(t("addPoolHint"))}</div></div>
               <button type="submit" class="btn-primary btn-lg">${esc(t("saveSettings"))}</button>
             </form>
@@ -2985,7 +3452,7 @@ const QR = (() => {
       if (state.tab === "queue" && state.isAdmin) body = renderQueueView();
       else if (state.tab === "printers" && state.isAdmin) body = renderPrintersView();
       else if (state.tab === "automation" && state.isAdmin) body = renderAutomationView();
-      app.innerHTML = `${renderHeader()}<main class="main">${body}</main>${renderPrePrintPayModal()}${renderReceiptModal()}${renderLoginModal()}`;
+      app.innerHTML = `${renderHeader()}<main class="main">${body}</main>${renderPrePrintPayModal()}${renderPreviewModal()}${renderReceiptModal()}${renderLoginModal()}`;
       bindEvents();
     }
 
@@ -3047,7 +3514,29 @@ const QR = (() => {
       if ($("btn-sim-job")) $("btn-sim-job").onclick = simulateIncomingJob;
       if ($("btn-export-csv")) $("btn-export-csv").onclick = exportCsv;
       if ($("btn-clear-done")) $("btn-clear-done").onclick = () => { state.jobs = state.jobs.filter(j => j.status !== "Printed" && j.status !== "Printed & Paid"); saveAll(); render(); };
-      document.querySelectorAll("[data-print-job]").forEach(b => b.onclick = () => { const j = state.jobs.find(x => x.id === b.dataset.printJob); if (j) { j.status = j.payment_status === "Paid" ? "Printed & Paid" : "Printed"; saveAll(); render(); showToast(`#${j.id} Printed!`, "success"); } });
+      document.querySelectorAll("[data-preview-job]").forEach(b => b.onclick = () => openAdminPreview(b.dataset.previewJob));
+      document.querySelectorAll("[data-print-job]").forEach(b => b.onclick = () => {
+        const j = state.jobs.find(x => x.id === b.dataset.printJob);
+        if (!j) return;
+        if (state.settings.requirePreviewBeforePrint && !j.verified_before_print) {
+          openAdminPreview(j.id);
+          return;
+        }
+        approveVerifiedJob(j.id);
+      });
+      if ($("btn-reupload")) $("btn-reupload").onclick = () => { state.trackedJobId = null; render(); };
+      if ($("btn-close-preview")) $("btn-close-preview").onclick = () => { state.previewJobId = null; render(); };
+      if ($("btn-prev-rotate")) $("btn-prev-rotate").onclick = () => { state.previewRotate = (state.previewRotate + 90) % 360; render(); };
+      if ($("btn-prev-zoom")) $("btn-prev-zoom").onclick = () => { state.previewZoom = !state.previewZoom; render(); };
+      document.querySelectorAll("[data-pcheck]").forEach(c => c.onchange = () => { state.previewChecks[c.dataset.pcheck] = c.checked; });
+      document.querySelectorAll("[data-rej-chip]").forEach(b => b.onclick = () => { state.previewRejectReason = b.dataset.rejChip; render(); });
+      if ($("inp-reject-reason")) $("inp-reject-reason").oninput = e => state.previewRejectReason = e.target.value;
+      if ($("btn-prev-reject")) $("btn-prev-reject").onclick = () => rejectJobFromPreview(state.previewJobId, state.previewRejectReason);
+      if ($("btn-prev-approve")) $("btn-prev-approve").onclick = () => approveVerifiedJob(state.previewJobId);
+      if ($("btn-prev-browser-print")) $("btn-prev-browser-print").onclick = () => {
+        const j = state.jobs.find(x => x.id === state.previewJobId);
+        if (j) printJobInBrowser(j);
+      };
       document.querySelectorAll("[data-pay-job]").forEach(b => b.onclick = () => { const j = state.jobs.find(x => x.id === b.dataset.payJob); if (j) { j.payment_status = "Paid"; if (j.status === "Printed") j.status = "Printed & Paid"; saveAll(); render(); showToast(`#${j.id} Paid!`, "success"); } });
       document.querySelectorAll("[data-del-job]").forEach(b => b.onclick = () => { state.jobs = state.jobs.filter(x => x.id !== b.dataset.delJob); saveAll(); render(); });
       if ($("settings-form")) $("settings-form").onsubmit = e => {
@@ -3059,6 +3548,7 @@ const QR = (() => {
         state.settings.colorRate = Math.max(1, Number(fd.get("colorRate")) || 10);
         state.settings.enableRandomUpi = Boolean(fd.get("enableRandomUpi"));
         state.settings.eraseFullRowOnExpire = Boolean(fd.get("eraseFullRowOnExpire"));
+        state.settings.requirePreviewBeforePrint = Boolean(fd.get("requirePreviewBeforePrint"));
         const pool = String(fd.get("upiPool") || "").split(/\r?\n/).map(s => s.trim()).filter(s => s.includes("@"));
         state.settings.upiPool = pool.length ? pool : [...DEFAULT_UPI_POOL];
         if (!state.settings.enableRandomUpi) { state.selectedUpi = state.settings.upiId; state.upiMode = "shop"; }
