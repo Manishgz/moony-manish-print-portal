@@ -425,7 +425,21 @@ const QR = (() => {
     "jobVerifiedToast": "Verified & sent to print!",
     "jobRejectedToast": "File rejected — customer will see the reason.",
     "reuploadBtn": "Upload Correct File",
-    "filterRejected": "Rejected"
+    "filterRejected": "Rejected",
+    "printPosterBtn": "Print QR Poster",
+    "printReportBtn": "Print Report",
+    "printTokenBtn": "Print Token Slip",
+    "standardBillBtn": "A4 Bill",
+    "thermalBillBtn": "Thermal 80mm",
+    "posterBanner": "SCAN, PRINT & PAY HERE",
+    "posterSub": "Send PDF or Photo straight from your phone — instant token & UPI payment!",
+    "posterScanUpload": "1. Scan to Upload File",
+    "posterScanUpi": "2. Scan UPI to Pay",
+    "posterStep1": "1. Scan Portal QR",
+    "posterStep2": "2. Upload PDF / Photo",
+    "posterStep3": "3. Pay UPI & Collect",
+    "reportTitle": "Print Queue & Revenue Report",
+    "reportGenerated": "Generated"
   },
   "hi": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -608,7 +622,21 @@ const QR = (() => {
     "jobVerifiedToast": "फ़ाइल सही पाई गई — प्रिंट के लिए अप्रूव!",
     "jobRejectedToast": "फ़ाइल रिजेक्ट कर दी गई — ग्राहक को कारण दिखेगा।",
     "reuploadBtn": "सही फ़ाइल अपलोड करें",
-    "filterRejected": "रिजेक्ट"
+    "filterRejected": "रिजेक्ट",
+    "printPosterBtn": "QR पोस्टर प्रिंट",
+    "printReportBtn": "रिपोर्ट प्रिंट",
+    "printTokenBtn": "टोकन स्लिप प्रिंट",
+    "standardBillBtn": "A4 बिल",
+    "thermalBillBtn": "थर्मल 80mm",
+    "posterBanner": "स्कैन करें, प्रिंट करें व पेमेंट करें",
+    "posterSub": "अपने फ़ोन से सीधे PDF या फ़ोटो भेजें — तुरंत टोकन व UPI पेमेंट!",
+    "posterScanUpload": "1. फ़ाइल अपलोड के लिए स्कैन करें",
+    "posterScanUpi": "2. पेमेंट के लिए UPI स्कैन करें",
+    "posterStep1": "1. पोर्टल QR स्कैन करें",
+    "posterStep2": "2. PDF / फ़ोटो अपलोड करें",
+    "posterStep3": "3. UPI पे करें व प्रिंट लें",
+    "reportTitle": "प्रिंट क्यू व कमाई रिपोर्ट",
+    "reportGenerated": "तारीख"
   },
   "hinglish": {
     "subtitleCustomer": "Scan • Upload • UPI Pay • Turant Counter Print",
@@ -791,7 +819,21 @@ const QR = (() => {
     "jobVerifiedToast": "Verified! Print ke liye approve ho gaya.",
     "jobRejectedToast": "File reject ho gayi — customer ko kaaran dikhega.",
     "reuploadBtn": "Sahi File Upload Karein",
-    "filterRejected": "Rejected"
+    "filterRejected": "Rejected",
+    "printPosterBtn": "QR Poster Print",
+    "printReportBtn": "Report Print",
+    "printTokenBtn": "Token Slip Print",
+    "standardBillBtn": "A4 Bill",
+    "thermalBillBtn": "Thermal 80mm",
+    "posterBanner": "SCAN, PRINT & PAY HERE",
+    "posterSub": "Apne phone se seedha PDF ya Photo bhejein — instant token & UPI!",
+    "posterScanUpload": "1. File Upload QR Scan Karein",
+    "posterScanUpi": "2. Payment ke liye UPI QR Scan Karein",
+    "posterStep1": "1. Portal QR Scan Karein",
+    "posterStep2": "2. PDF / Photo Upload Karein",
+    "posterStep3": "3. UPI Pay & Print Lein",
+    "reportTitle": "Print Queue & Revenue Report",
+    "reportGenerated": "Time"
   },
   "bho": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -974,7 +1016,21 @@ const QR = (() => {
     "jobVerifiedToast": "जाँच सही भइल — प्रिंट चालू!",
     "jobRejectedToast": "फ़ाइल रिजेक्ट हो गइल।",
     "reuploadBtn": "सही फ़ाइल भेजीं",
-    "filterRejected": "रिजेक्ट"
+    "filterRejected": "रिजेक्ट",
+    "printPosterBtn": "QR पोस्टर प्रिंट",
+    "printReportBtn": "रिपोर्ट प्रिंट",
+    "printTokenBtn": "टोकन प्रिंट",
+    "standardBillBtn": "A4 बिल",
+    "thermalBillBtn": "थर्मल 80mm",
+    "posterBanner": "स्कैन करीं, प्रिंट करीं आ पेमेंट करीं",
+    "posterSub": "अपना फ़ोन से सीधे PDF भा फ़ोटो भेजीं!",
+    "posterScanUpload": "1. फ़ाइल भेजे खातिर स्कैन करीं",
+    "posterScanUpi": "2. UPI पेमेंट खातिर स्कैन करीं",
+    "posterStep1": "1. QR स्कैन करीं",
+    "posterStep2": "2. PDF / फ़ोटो भेजीं",
+    "posterStep3": "3. UPI पे करीं आ प्रिंट लीं",
+    "reportTitle": "प्रिंट क्यू आ कमाई रिपोर्ट",
+    "reportGenerated": "समय"
   },
   "bn": {
     "subtitleCustomer": "স্ক্যান • আপলোড • UPI পেমেন্ট • দ্রুত প্রিন্ট",
@@ -1157,7 +1213,21 @@ const QR = (() => {
     "jobVerifiedToast": "যাচাই সম্পন্ন — প্রিন্টে পাঠানো হয়েছে!",
     "jobRejectedToast": "ফাইল বাতিল হয়েছে।",
     "reuploadBtn": "সঠিক ফাইল আপলোড করুন",
-    "filterRejected": "বাতিল"
+    "filterRejected": "বাতিল",
+    "printPosterBtn": "QR পোস্টার প্রিন্ট",
+    "printReportBtn": "রিপোর্ট প্রিন্ট",
+    "printTokenBtn": "টোকেন স্লিপ প্রিন্ট",
+    "standardBillBtn": "A4 বিল",
+    "thermalBillBtn": "থার্মাল 80mm",
+    "posterBanner": "স্ক্যান করুন, প্রিন্ট ও পেমেন্ট করুন",
+    "posterSub": "ফোন থেকে সরাসরি PDF বা ছবি পাঠান!",
+    "posterScanUpload": "1. ফাইল আপলোডে স্ক্যান করুন",
+    "posterScanUpi": "2. পেমেন্টে UPI স্ক্যান করুন",
+    "posterStep1": "1. QR স্ক্যান করুন",
+    "posterStep2": "2. PDF / ছবি আপলোড",
+    "posterStep3": "3. UPI পেমেন্ট ও সংগ্রহ",
+    "reportTitle": "প্রিন্ট কিউ ও আয় রিপোর্ট",
+    "reportGenerated": "সময়"
   },
   "mr": {
     "subtitleCustomer": "स्कॅन • अपलोड • UPI पेमेंट • झटपट प्रिंट",
@@ -1340,7 +1410,21 @@ const QR = (() => {
     "jobVerifiedToast": "तपासणी पूर्ण — प्रिंटसाठी मंजूर!",
     "jobRejectedToast": "फाइल रिजेक्ट केली आहे.",
     "reuploadBtn": "योग्य फाइल अपलोड करा",
-    "filterRejected": "रिजेक्ट"
+    "filterRejected": "रिजेक्ट",
+    "printPosterBtn": "QR पोस्टर प्रिंट",
+    "printReportBtn": "रिपोर्ट प्रिंट",
+    "printTokenBtn": "टोकन स्लिप प्रिंट",
+    "standardBillBtn": "A4 बिल",
+    "thermalBillBtn": "थर्मल 80mm",
+    "posterBanner": "स्कॅन करा, प्रिंट करा आणि पेमेंट करा",
+    "posterSub": "फोनवरून थेट PDF किंवा फोटो पाठवा!",
+    "posterScanUpload": "1. अपलोडसाठी QR स्कॅन करा",
+    "posterScanUpi": "2. पेमेंटसाठी UPI स्कॅन करा",
+    "posterStep1": "1. QR स्कॅन करा",
+    "posterStep2": "2. PDF / फोटो अपलोड करा",
+    "posterStep3": "3. UPI पे करा व प्रिंट घ्या",
+    "reportTitle": "प्रिंट क्यू आणि उत्पन्न रिपोर्ट",
+    "reportGenerated": "वेळ"
   },
   "ta": {
     "subtitleCustomer": "ஸ்கேன் • பதிவேற்றம் • UPI பணம் • உடனடி அச்சு",
@@ -1523,7 +1607,21 @@ const QR = (() => {
     "jobVerifiedToast": "சரிபார்க்கப்பட்டது — அச்சுக்கு அனுப்பப்பட்டது!",
     "jobRejectedToast": "கோப்பு நிராகரிக்கப்பட்டது.",
     "reuploadBtn": "சரியான கோப்பைப் பதிவேற்றுக",
-    "filterRejected": "நிராகரிக்கப்பட்டது"
+    "filterRejected": "நிராகரிக்கப்பட்டது",
+    "printPosterBtn": "QR போஸ்டர் அச்சு",
+    "printReportBtn": "அறிக்கை அச்சு",
+    "printTokenBtn": "டோக்கன் சீட்டு அச்சு",
+    "standardBillBtn": "A4 பில்",
+    "thermalBillBtn": "தெர்மல் 80mm",
+    "posterBanner": "ஸ்கேன் செய்து அச்சிட்டு பணம் செலுத்துங்கள்",
+    "posterSub": "போனிலிருந்து நேரடியாக PDF அல்லது படம் அனுப்புங்கள்!",
+    "posterScanUpload": "1. கோப்பு பதிவேற்ற ஸ்கேன் செய்க",
+    "posterScanUpi": "2. கட்டணத்திற்கு UPI ஸ்கேன் செய்க",
+    "posterStep1": "1. QR ஸ்கேன் செய்க",
+    "posterStep2": "2. PDF / படம் பதிவேற்றுக",
+    "posterStep3": "3. UPI செலுத்தி பெறுக",
+    "reportTitle": "அச்சு வரிசை & வருமான அறிக்கை",
+    "reportGenerated": "நேரம்"
   },
   "gu": {
     "subtitleCustomer": "સ્કેન • અપલોડ • UPI પેમેન્ટ • ઝડપી પ્રિન્ટ",
@@ -1706,7 +1804,21 @@ const QR = (() => {
     "jobVerifiedToast": "ચકાસણી પૂર્ણ — પ્રિન્ટ માટે મંજૂર!",
     "jobRejectedToast": "ફાઈલ રિજેક્ટ થઈ છે.",
     "reuploadBtn": "સાચી ફાઈલ અપલોડ કરો",
-    "filterRejected": "રિજેક્ટ"
+    "filterRejected": "રિજેક્ટ",
+    "printPosterBtn": "QR પોસ્ટર પ્રિન્ટ",
+    "printReportBtn": "રિપોર્ટ પ્રિન્ટ",
+    "printTokenBtn": "ટોકન સ્લિપ પ્રિન્ટ",
+    "standardBillBtn": "A4 બિલ",
+    "thermalBillBtn": "થર્મલ 80mm",
+    "posterBanner": "સ્કેન કરો, પ્રિન્ટ કરો અને પેમેન્ટ કરો",
+    "posterSub": "ફોનથી સીધી PDF અથવા ફોટો મોકલો!",
+    "posterScanUpload": "1. ફાઈલ અપલોડ માટે સ્કેન કરો",
+    "posterScanUpi": "2. પેમેન્ટ માટે UPI સ્કેન કરો",
+    "posterStep1": "1. QR સ્કેન કરો",
+    "posterStep2": "2. PDF / ફોટો અપલોડ",
+    "posterStep3": "3. UPI પેમેન્ટ અને પ્રિન્ટ",
+    "reportTitle": "પ્રિન્ટ ક્યૂ અને આવક રિપોર્ટ",
+    "reportGenerated": "સમય"
   },
   "te": {
     "subtitleCustomer": "స్కాన్ • అప్‌లోడ్ • UPI పేమెంట్ • తక్షణ ప్రింట్",
@@ -1889,7 +2001,21 @@ const QR = (() => {
     "jobVerifiedToast": "ధృవీకరించబడింది — ప్రింట్‌కు ఆమోదం!",
     "jobRejectedToast": "ఫైల్ తిరస్కరించబడింది.",
     "reuploadBtn": "సరైన ఫైల్ అప్‌లోడ్ చేయండి",
-    "filterRejected": "తిరస్కరించినవి"
+    "filterRejected": "తిరస్కరించినవి",
+    "printPosterBtn": "QR పోస్టర్ ప్రింట్",
+    "printReportBtn": "రిపోర్ట్ ప్రింట్",
+    "printTokenBtn": "టోకెన్ స్లిప్ ప్రింట్",
+    "standardBillBtn": "A4 బిల్లు",
+    "thermalBillBtn": "థర్మల్ 80mm",
+    "posterBanner": "స్కాన్ చేయండి, ప్రింట్ & పే చేయండి",
+    "posterSub": "మీ ఫోన్ నుండి నేరుగా PDF లేదా ఫోటో పంపండి!",
+    "posterScanUpload": "1. అప్‌లోడ్ కోసం QR స్కాన్ చేయండి",
+    "posterScanUpi": "2. పేమెంట్ కోసం UPI స్కాన్ చేయండి",
+    "posterStep1": "1. QR స్కాన్ చేయండి",
+    "posterStep2": "2. PDF / ఫోటో అప్‌లోడ్",
+    "posterStep3": "3. UPI చెల్లించి తీసుకోండి",
+    "reportTitle": "ప్రింట్ క్యూ & ఆదాయ రిపోర్ట్",
+    "reportGenerated": "సమయం"
   },
   "kn": {
     "subtitleCustomer": "ಸ್ಕ್ಯಾನ್ • ಅಪ್‌ಲೋಡ್ • UPI ಪಾವತಿ • ತಕ್ಷಣ ಪ್ರಿಂಟ್",
@@ -2072,7 +2198,21 @@ const QR = (() => {
     "jobVerifiedToast": "ಪರಿಶೀಲನೆ ಪೂರ್ಣ — ಪ್ರಿಂಟ್‌ಗೆ ಅನುಮೋದನೆ!",
     "jobRejectedToast": "ಫೈಲ್ ತಿರಸ್ಕರಿಸಲಾಗಿದೆ.",
     "reuploadBtn": "ಸರಿಯಾದ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
-    "filterRejected": "ತಿರಸ್ಕೃತ"
+    "filterRejected": "ತಿರಸ್ಕೃತ",
+    "printPosterBtn": "QR ಪೋಸ್ಟರ್ ಪ್ರಿಂಟ್",
+    "printReportBtn": "ವರದಿ ಪ್ರಿಂಟ್",
+    "printTokenBtn": "ಟೋಕನ್ ಸ್ಲಿಪ್ ಪ್ರಿಂಟ್",
+    "standardBillBtn": "A4 ಬಿಲ್",
+    "thermalBillBtn": "ಥರ್ಮಲ್ 80mm",
+    "posterBanner": "ಸ್ಕ್ಯಾನ್ ಮಾಡಿ, ಪ್ರಿಂಟ್ & ಪೇ ಮಾಡಿ",
+    "posterSub": "ನಿಮ್ಮ ಫೋನ್‌ನಿಂದ ನೇರವಾಗಿ PDF ಅಥವಾ ಫೋಟೋ ಕಳುಹಿಸಿ!",
+    "posterScanUpload": "1. ಅಪ್‌ಲೋಡ್‌ಗೆ QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "posterScanUpi": "2. ಪಾವತಿಗೆ UPI ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "posterStep1": "1. QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "posterStep2": "2. PDF / ಫೋಟೋ ಅಪ್‌ಲೋಡ್",
+    "posterStep3": "3. UPI ಪಾವತಿಸಿ ಪಡೆಯಿರಿ",
+    "reportTitle": "ಪ್ರಿಂಟ್ ಕ್ಯೂ & ಆದಾಯ ವರದಿ",
+    "reportGenerated": "ಸಮಯ"
   },
   "ml": {
     "subtitleCustomer": "സ്കാൻ • അപ്‌ലോഡ് • UPI പേയ്‌മെന്റ് • ഉടൻ പ്രിന്റ്",
@@ -2255,7 +2395,21 @@ const QR = (() => {
     "jobVerifiedToast": "പരിശോധന പൂർത്തിയായി — പ്രിന്റിന് അനുമതി!",
     "jobRejectedToast": "ഫയൽ നിരസിച്ചു.",
     "reuploadBtn": "ശരിയായ ഫയൽ അപ്‌ലോഡ് ചെയ്യുക",
-    "filterRejected": "നിരസിച്ചത്"
+    "filterRejected": "നിരസിച്ചത്",
+    "printPosterBtn": "QR പോസ്റ്റർ പ്രിന്റ്",
+    "printReportBtn": "റിപ്പോർട്ട് പ്രിന്റ്",
+    "printTokenBtn": "ടോക്കൺ സ്ലിപ്പ് പ്രിന്റ്",
+    "standardBillBtn": "A4 ബിൽ",
+    "thermalBillBtn": "തെർമൽ 80mm",
+    "posterBanner": "സ്കാൻ ചെയ്യുക, പ്രിന്റ് & പേ ചെയ്യുക",
+    "posterSub": "ഫോണിൽ നിന്ന് നേരിട്ട് PDF അല്ലെങ്കിൽ ഫോട്ടോ അയക്കൂ!",
+    "posterScanUpload": "1. അപ്‌ലോഡിനായി QR സ്കാൻ ചെയ്യുക",
+    "posterScanUpi": "2. പേയ്‌മെന്റിനായി UPI സ്കാൻ ചെയ്യുക",
+    "posterStep1": "1. QR സ്കാൻ ചെയ്യുക",
+    "posterStep2": "2. PDF / ഫോട്ടോ അപ്‌ലോഡ്",
+    "posterStep3": "3. UPI അടച്ച് വാങ്ങുക",
+    "reportTitle": "പ്രിന്റ് ക്യൂ & വരുമാന റിപ്പോർട്ട്",
+    "reportGenerated": "സമയം"
   }
 };
 
@@ -2391,6 +2545,8 @@ const QR = (() => {
       utrInput: "",
       // Receipt modal
       receiptJobId: null,
+      receiptThermal: false,
+      tokenPrintJobId: null,
       // Admin Pre-Print Preview & Verification modal
       previewJobId: null,
       previewRotate: 0,
@@ -2497,9 +2653,35 @@ const QR = (() => {
       saveAll(); render();
       showToast(`${t("jobRejectedToast")} (#${j.id})`, "error");
     }
+
+    function printTarget(target) {
+      if (typeof document === "undefined" || !document.body) return;
+      document.body.dataset.printTarget = target;
+      const cleanup = () => {
+        try { delete document.body.dataset.printTarget; } catch {}
+        if (typeof window !== "undefined") window.removeEventListener("afterprint", cleanup);
+      };
+      if (typeof window !== "undefined") {
+        window.addEventListener("afterprint", cleanup);
+        setTimeout(() => { if (typeof window.print === "function") window.print(); }, 60);
+        setTimeout(cleanup, 4000);
+      }
+    }
+    function printTokenSlip(jobId) {
+      state.tokenPrintJobId = jobId;
+      render();
+      printTarget("token");
+    }
+    function printShopPoster() {
+      printTarget("poster");
+    }
+    function printQueueReport() {
+      printTarget("report");
+    }
+
     function printJobInBrowser(job) {
       const prev = getJobPreviewSrc(job);
-      if (!prev) return;
+      if (!prev) { printTokenSlip(job.id); return; }
       const w = window.open("", "_blank", "width=900,height=700");
       if (!w) { window.open(prev.url, "_blank"); return; }
       const escTitle = String(job.id || "Print").replace(/[<>"]/g, "");
@@ -3008,7 +3190,8 @@ const QR = (() => {
           </div>
           <div class="grid-2">
             <button data-open-receipt="${esc(job.id)}" class="btn-primary" style="padding:11px;">${IC.receipt(15)}<span>${esc(t("viewReceipt"))}</span></button>
-            <button id="btn-new-upload" class="btn-ghost" style="padding:11px;">${esc(t("newUpload"))}</button>
+            <button type="button" data-print-token="${esc(job.id)}" class="btn-ghost" style="padding:11px;">${IC.printer(14)}<span>${esc(t("printTokenBtn"))}</span></button>
+            <button id="btn-new-upload" class="btn-ghost" style="padding:11px;grid-column:span 2;">${esc(t("newUpload"))}</button>
           </div>
         </div>
       `;
@@ -3203,6 +3386,76 @@ const QR = (() => {
       `;
     }
 
+    function renderPrintableSheets() {
+      const origin = portalOrigin();
+      const shopUpi = state.settings.upiId || "7979785383@yapl";
+      const upiQrVal = `upi://pay?pa=${encodeURIComponent(shopUpi)}&pn=${encodeURIComponent(state.settings.shopName || "Moony Manish Shop")}&cu=INR`;
+      const tokJob = state.jobs.find(j => j.id === (state.tokenPrintJobId || state.trackedJobId || state.receiptJobId));
+      const pending = state.jobs.filter(j => j.status === "Pending Approval").length;
+      const printed = state.jobs.filter(j => j.status === "Printed" || j.status === "Printed & Paid").length;
+      const sheets = state.jobs.reduce((a, j) => a + (Number(j.pages) || 1) * (Number(j.copies) || 1), 0);
+      const revenue = state.jobs.filter(j => j.payment_status === "Paid").reduce((a, j) => a + Number(j.total_price || 0), 0);
+      return `
+        <div id="printable-poster" class="print-only-sheet">
+          <div class="poster-sheet">
+            <div class="poster-banner">${esc(t("posterBanner"))}</div>
+            <h1 style="font-size:28px;font-weight:800;margin:6px 0;">${esc(state.settings.shopName)}</h1>
+            <p style="font-size:13px;color:#475569;margin:0 0 6px;">${esc(t("posterSub"))}</p>
+            <p style="font-size:13px;font-weight:700;margin:0;">B&amp;W: ₹${state.settings.bwRate}/pg &bull; Color: ₹${state.settings.colorRate}/pg</p>
+            <div class="poster-grid">
+              <div class="poster-box">
+                <strong style="font-size:12px;color:#1d4ed8;">${esc(t("posterScanUpload"))}</strong>
+                ${QR.svg(origin, 175)}
+                <span class="mono" style="font-size:11px;word-break:break-all;">${esc(origin)}</span>
+              </div>
+              <div class="poster-box upi">
+                <strong style="font-size:12px;color:#047857;">${esc(t("posterScanUpi"))}</strong>
+                ${QR.svg(upiQrVal, 175)}
+                <span class="mono" style="font-size:12px;font-weight:700;">${esc(shopUpi)}</span>
+              </div>
+            </div>
+            <div class="poster-steps">
+              <div>${esc(t("posterStep1"))}</div><div>${esc(t("posterStep2"))}</div><div>${esc(t("posterStep3"))}</div>
+            </div>
+          </div>
+        </div>
+        ${tokJob ? `<div id="printable-token-slip" class="print-only-sheet">
+          <div class="token-slip-sheet">
+            <div style="font-size:15px;font-weight:800;">${esc(state.settings.shopName)}</div>
+            <div style="font-size:11px;color:#475569;margin-bottom:8px;">${esc(t("tokenLabel"))}</div>
+            <div class="mono" style="font-size:20px;font-weight:800;border:2px solid #0f172a;border-radius:10px;padding:6px;margin-bottom:10px;">#${esc(tokJob.id)}</div>
+            <div style="font-size:12px;text-align:left;line-height:1.5;margin-bottom:10px;">
+              <div><strong>${esc(tokJob.customer_name)}</strong></div>
+              <div>${esc(tokJob.file_name)}</div>
+              <div>${tokJob.pages}${esc(t("pagesShort"))} × ${tokJob.copies}${esc(t("copiesShort"))} • ${tokJob.color_mode.toUpperCase()} • ${tokJob.sides}</div>
+              <div><strong>₹${tokJob.total_price} (${tokJob.payment_status})</strong></div>
+              ${tokJob.upi_id ? `<div class="mono" style="font-size:11px;">${esc(tokJob.upi_id)}</div>` : ""}
+            </div>
+            <div style="display:flex;justify-content:center;margin:8px 0;">${QR.svg(origin + "/?token=" + encodeURIComponent(tokJob.id), 120)}</div>
+            <div style="font-size:10px;color:#64748b;">${esc(new Date(tokJob.created_at).toLocaleString())}</div>
+          </div>
+        </div>` : ""}
+        <div id="printable-report" class="print-only-sheet">
+          <div class="report-sheet">
+            <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #0f172a;padding-bottom:8px;">
+              <h2 style="margin:0;font-size:20px;font-weight:800;">${esc(state.settings.shopName)} — ${esc(t("reportTitle"))}</h2>
+              <div style="font-size:11px;color:#475569;">${esc(t("reportGenerated"))}: ${esc(new Date().toLocaleString())}</div>
+            </div>
+            <div class="report-kpis">
+              <div class="report-kpi"><div style="font-size:11px;color:#475569;">${esc(t("pendingStat"))}</div><strong style="font-size:18px;">${pending}</strong></div>
+              <div class="report-kpi"><div style="font-size:11px;color:#475569;">${esc(t("printedStat"))}</div><strong style="font-size:18px;">${printed}</strong></div>
+              <div class="report-kpi"><div style="font-size:11px;color:#475569;">${esc(t("sheetsStat"))}</div><strong style="font-size:18px;">${sheets}</strong></div>
+              <div class="report-kpi"><div style="font-size:11px;color:#475569;">${esc(t("revenueStat"))}</div><strong style="font-size:18px;">₹${revenue}</strong></div>
+            </div>
+            <table class="report-table">
+              <thead><tr><th>Token</th><th>Customer</th><th>File</th><th>Specs</th><th>Status</th><th>Payment</th><th style="text-align:right;">Total</th></tr></thead>
+              <tbody>${state.jobs.map(j => `<tr><td class="mono">#${esc(j.id)}</td><td>${esc(j.customer_name)}</td><td>${esc(j.file_name)}</td><td>${j.pages}×${j.copies} ${j.color_mode.toUpperCase()}</td><td>${esc(j.status)}</td><td>${esc(j.payment_status)} (${esc(j.payment_method)})</td><td style="text-align:right;font-weight:700;">₹${j.total_price}</td></tr>`).join("")}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
     function renderReceiptModal() {
       if (!state.receiptJobId) return "";
       const job = state.jobs.find(j => j.id === state.receiptJobId);
@@ -3213,10 +3466,12 @@ const QR = (() => {
         <div class="modal-backdrop">
           <div style="max-width:520px;width:100%;" class="stack">
             <div class="row no-print" style="justify-content:flex-end;">
-              <button onclick="window.print()" class="btn-primary">${IC.printer(14)}<span>${esc(t("printBill"))}</span></button>
+              <button type="button" id="btn-toggle-thermal" class="btn-ghost">${esc(state.receiptThermal ? t("standardBillBtn") : t("thermalBillBtn"))}</button>
+              <button type="button" data-print-token="${esc(job.id)}" class="btn-ghost">${esc(t("printTokenBtn"))}</button>
+              <button type="button" id="btn-print-receipt" class="btn-primary">${IC.printer(14)}<span>${esc(t("printBill"))}</span></button>
               <button id="btn-close-receipt" class="btn-ghost">${esc(t("close"))}</button>
             </div>
-            <div id="printable-receipt" class="receipt-box">
+            <div id="printable-receipt" class="receipt-box ${state.receiptThermal ? "thermal" : ""}">
               <div class="receipt-head">
                 <div><h3 style="margin:0;font-size:18px;font-weight:800;">${esc(state.settings.shopName)}</h3><div style="font-size:12px;opacity:.8;">${esc(t("receiptTitle"))}</div></div>
                 <span class="badge" style="background:${isPaid ? "#10b981" : "#f59e0b"};color:#fff;padding:4px 10px;">${isPaid ? esc(t("paid")) : esc(t("unpaid"))}</span>
@@ -3323,7 +3578,7 @@ const QR = (() => {
               <div class="row-between" style="padding-top:10px;border-top:1px solid var(--border);">
                 <button type="button" id="btn-prev-reject" class="btn-danger">✕ ${esc(t("rejectBtn"))}</button>
                 <div class="row" style="flex-wrap:wrap;">
-                  ${prev ? `<button type="button" id="btn-prev-browser-print" class="btn-ghost">${esc(t("browserPrintBtn"))}</button>` : ""}
+                  ${`<button type="button" id="btn-prev-browser-print" class="btn-ghost">${esc(prev ? t("browserPrintBtn") : t("printTokenBtn"))}</button>`}
                   <button type="button" id="btn-prev-approve" ${isErased ? "disabled style='opacity:.45;cursor:not-allowed;'" : ""} class="btn-success">✓ ${esc(t("verifyPrintBtn"))}</button>
                 </div>
               </div>
@@ -3359,6 +3614,8 @@ const QR = (() => {
                 <div class="row">${["all", "pending", "printing", "printed", "rejected"].map(f => `<button data-filter="${f}" class="tab-btn btn-sm ${state.queueFilter === f ? "active" : ""}">${esc(f === "rejected" ? t("filterRejected") : t(f))}</button>`).join("")}</div>
                 <div class="row" style="flex-wrap:wrap;">
                   <button id="btn-sim-job" class="btn-primary btn-sm">${esc(t("simulateJob"))}</button>
+                  <button id="btn-print-poster" class="btn-ghost btn-sm">${IC.printer(13)}<span>${esc(t("printPosterBtn"))}</span></button>
+                  <button id="btn-print-report" class="btn-ghost btn-sm">${IC.printer(13)}<span>${esc(t("printReportBtn"))}</span></button>
                   <button id="btn-export-csv" class="btn-ghost btn-sm">${esc(t("exportCsv"))}</button>
                   <button id="btn-clear-done" class="btn-ghost btn-sm">${esc(t("clearDone"))}</button>
                 </div>
@@ -3452,7 +3709,7 @@ const QR = (() => {
       if (state.tab === "queue" && state.isAdmin) body = renderQueueView();
       else if (state.tab === "printers" && state.isAdmin) body = renderPrintersView();
       else if (state.tab === "automation" && state.isAdmin) body = renderAutomationView();
-      app.innerHTML = `${renderHeader()}<main class="main">${body}</main>${renderPrePrintPayModal()}${renderPreviewModal()}${renderReceiptModal()}${renderLoginModal()}`;
+      app.innerHTML = `${renderHeader()}<main class="main">${body}</main>${renderPrePrintPayModal()}${renderPreviewModal()}${renderReceiptModal()}${renderLoginModal()}${renderPrintableSheets()}`;
       bindEvents();
     }
 
@@ -3513,6 +3770,11 @@ const QR = (() => {
       document.querySelectorAll("[data-filter]").forEach(b => b.onclick = () => { state.queueFilter = b.dataset.filter; render(); });
       if ($("btn-sim-job")) $("btn-sim-job").onclick = simulateIncomingJob;
       if ($("btn-export-csv")) $("btn-export-csv").onclick = exportCsv;
+      if ($("btn-print-poster")) $("btn-print-poster").onclick = printShopPoster;
+      if ($("btn-print-report")) $("btn-print-report").onclick = printQueueReport;
+      if ($("btn-print-receipt")) $("btn-print-receipt").onclick = () => printTarget("receipt");
+      if ($("btn-toggle-thermal")) $("btn-toggle-thermal").onclick = () => { state.receiptThermal = !state.receiptThermal; render(); };
+      document.querySelectorAll("[data-print-token]").forEach(b => b.onclick = () => printTokenSlip(b.dataset.printToken));
       if ($("btn-clear-done")) $("btn-clear-done").onclick = () => { state.jobs = state.jobs.filter(j => j.status !== "Printed" && j.status !== "Printed & Paid"); saveAll(); render(); };
       document.querySelectorAll("[data-preview-job]").forEach(b => b.onclick = () => openAdminPreview(b.dataset.previewJob));
       document.querySelectorAll("[data-print-job]").forEach(b => b.onclick = () => {
