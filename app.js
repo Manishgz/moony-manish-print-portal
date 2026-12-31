@@ -451,7 +451,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Tap Mobile Print / Share to open iOS Share Sheet and select Print (AirPrint).",
     "mobilePrintSharedToast": "Opened mobile print / share sheet!",
     "mobilePrintFallbackToast": "Downloaded — open the file and tap Print!",
-    "noLiveFileToast": "No live file stored here — printing Token Slip instead."
+    "noLiveFileToast": "No live file stored here — printing Token Slip instead.",
+    "autoDetectBtn": "Auto-Detect Printer",
+    "scanUsbBtn": "Scan USB Printer",
+    "downloadPs1Btn": "Windows Setup Script (.ps1)",
+    "printerReadyLabel": "Printer Connected",
+    "printerFallbackLabel": "No Printer Detected — Microsoft Print to PDF Active",
+    "printerScanningLabel": "Scanning for printers...",
+    "autoPrintPdfBtn": "Auto-Print / Save PDF",
+    "autoPrintFallbackToast": "No printer available — choose 'Microsoft Print to PDF' / 'Save as PDF' in the print dialog.",
+    "autoPrintSentAgentToast": "Sent directly to printer via Local Print Agent!",
+    "autoPrintStartedToast": "Printer ready — starting print dialog!",
+    "usbScanUnsupported": "WebUSB printer scan requires Chrome/Edge on HTTPS. Use the Windows Setup Script or Auto-Detect.",
+    "usbPrinterAdded": "USB printer detected and set as active!",
+    "driverHubTitle": "All-Brand Printer Driver Directory",
+    "driverHubSub": "Search official universal drivers for every major printer company. Static websites cannot silently install Windows drivers — download once from the official link or run the Windows Setup Script (.ps1).",
+    "driverSearchPlaceholder": "Search brand or model (HP, Canon, Epson, Brother, Xerox...)",
+    "officialDriverBtn": "Official Driver",
+    "setActiveBtn": "Set Active",
+    "activePrinterBadge": "Active",
+    "fallbackActiveBtn": "Use Microsoft Print to PDF",
+    "autoPrintRuleLabel": "Auto-Print when printer ready (else Microsoft Print to PDF)",
+    "agentUrlLabel": "Local Print Agent URL (optional)",
+    "browserLimitNote": "Browser security note: A website cannot silently install OS drivers or bypass the print dialog without a local PC agent. Use the .ps1 script below once on your Windows shop PC to verify Microsoft Print to PDF and universal class drivers."
   },
   "hi": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -660,7 +682,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "मोबाइल प्रिंट / शेयर दबाएं और iOS Share मेनू में Print (AirPrint) चुनें।",
     "mobilePrintSharedToast": "मोबाइल प्रिंट / शेयर मेनू खुल गया!",
     "mobilePrintFallbackToast": "फ़ाइल डाउनलोड हो गई — खोलकर Print दबाएं!",
-    "noLiveFileToast": "लाइव फ़ाइल उपलब्ध नहीं — टोकन स्लिप प्रिंट की जा रही है।"
+    "noLiveFileToast": "लाइव फ़ाइल उपलब्ध नहीं — टोकन स्लिप प्रिंट की जा रही है।",
+    "autoDetectBtn": "प्रिंटर ऑटो-डिटेक्ट करें",
+    "scanUsbBtn": "USB प्रिंटर स्कैन",
+    "downloadPs1Btn": "Windows सेटअप स्क्रिप्ट (.ps1)",
+    "printerReadyLabel": "प्रिंटर कनेक्टेड है",
+    "printerFallbackLabel": "कोई प्रिंटर नहीं मिला — Microsoft Print to PDF चालू",
+    "printerScanningLabel": "प्रिंटर खोजा जा रहा है...",
+    "autoPrintPdfBtn": "ऑटो-प्रिंट / Save PDF",
+    "autoPrintFallbackToast": "प्रिंटर उपलब्ध नहीं है — प्रिंट बॉक्स में 'Microsoft Print to PDF' / 'Save as PDF' चुनें।",
+    "autoPrintSentAgentToast": "Local Print Agent से सीधे प्रिंटर पर भेजा गया!",
+    "autoPrintStartedToast": "प्रिंटर तैयार है — प्रिंट शुरू हो रहा है!",
+    "usbScanUnsupported": "WebUSB स्कैन के लिए HTTPS पर Chrome/Edge चाहिए। Windows स्क्रिप्ट या ऑटो-डिटेक्ट उपयोग करें।",
+    "usbPrinterAdded": "USB प्रिंटर मिल गया और सक्रिय किया गया!",
+    "driverHubTitle": "सभी कंपनियों के प्रिंटर ड्राइवर डायरेक्टरी",
+    "driverHubSub": "हर बड़ी कंपनी के ऑफिशियल यूनिवर्सल ड्राइवर लिंक। वेबसाइट अपने आप Windows ड्राइवर इंस्टॉल नहीं कर सकती — ऑफिशियल लिंक से डाउनलोड करें या .ps1 स्क्रिप्ट चलाएं।",
+    "driverSearchPlaceholder": "कंपनी या मॉडल खोजें (HP, Canon, Epson, Brother, Xerox...)",
+    "officialDriverBtn": "ऑफिशियल ड्राइवर",
+    "setActiveBtn": "एक्टिव सेट करें",
+    "activePrinterBadge": "एक्टिव",
+    "fallbackActiveBtn": "Microsoft Print to PDF चुनें",
+    "autoPrintRuleLabel": "प्रिंटर मिले तो ऑटो-प्रिंट (वरना Microsoft Print to PDF)",
+    "agentUrlLabel": "Local Print Agent URL (वैकल्पिक)",
+    "browserLimitNote": "ब्राउज़र सुरक्षा सूचना: कोई भी वेबसाइट बिना लोकल एजेंट के Windows ड्राइवर चुपचाप इंस्टॉल नहीं कर सकती। शॉप PC पर एक बार .ps1 स्क्रिप्ट चलाएं।"
   },
   "hinglish": {
     "subtitleCustomer": "Scan • Upload • UPI Pay • Turant Counter Print",
@@ -869,7 +913,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Mobile Print / Share dabakar iOS Share menu mein Print (AirPrint) select karein.",
     "mobilePrintSharedToast": "Mobile print / share sheet khul gayi!",
     "mobilePrintFallbackToast": "File download ho gayi — open karke Print karein!",
-    "noLiveFileToast": "Live file available nahi hai — Token Slip print ho rahi hai."
+    "noLiveFileToast": "Live file available nahi hai — Token Slip print ho rahi hai.",
+    "autoDetectBtn": "Auto-Detect Printer",
+    "scanUsbBtn": "Scan USB Printer",
+    "downloadPs1Btn": "Windows Setup Script (.ps1)",
+    "printerReadyLabel": "Printer Connected Hai",
+    "printerFallbackLabel": "Printer Nahi Mila — Microsoft Print to PDF Active",
+    "printerScanningLabel": "Printers scan ho rahe hain...",
+    "autoPrintPdfBtn": "Auto-Print / Save PDF",
+    "autoPrintFallbackToast": "Printer available nahi hai — print dialog mein 'Microsoft Print to PDF' / 'Save as PDF' select karein.",
+    "autoPrintSentAgentToast": "Local Print Agent se seedha printer par bhej diya!",
+    "autoPrintStartedToast": "Printer ready hai — print start ho raha hai!",
+    "usbScanUnsupported": "WebUSB scan ke liye Chrome/Edge chahiye. Windows Setup Script ya Auto-Detect use karein.",
+    "usbPrinterAdded": "USB printer detect ho gaya aur active set hua!",
+    "driverHubTitle": "All-Brand Printer Driver Hub",
+    "driverHubSub": "Sabhi major companies ke official universal drivers. Website silently Windows driver install nahi kar sakti — official link ya .ps1 script use karein.",
+    "driverSearchPlaceholder": "Brand ya model search karein (HP, Canon, Epson, Brother...)",
+    "officialDriverBtn": "Official Driver",
+    "setActiveBtn": "Set Active",
+    "activePrinterBadge": "Active",
+    "fallbackActiveBtn": "Use Microsoft Print to PDF",
+    "autoPrintRuleLabel": "Printer ready ho to Auto-Print (warna Microsoft Print to PDF)",
+    "agentUrlLabel": "Local Print Agent URL (optional)",
+    "browserLimitNote": "Browser security note: Static website Windows drivers silently install nahi kar sakti. Shop PC par ek baar .ps1 script chalayein."
   },
   "bho": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -1078,7 +1144,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share मेनू में जाके Print (AirPrint) चुनीं।",
     "mobilePrintSharedToast": "मोबाइल प्रिंट / शेयर खुल गइल!",
     "mobilePrintFallbackToast": "फ़ाइल डाउनलोड भइल — खोलके प्रिंट करीं!",
-    "noLiveFileToast": "लाइव फ़ाइल नइखे — टोकन स्लिप प्रिंट हो रहल बा।"
+    "noLiveFileToast": "लाइव फ़ाइल नइखे — टोकन स्लिप प्रिंट हो रहल बा।",
+    "autoDetectBtn": "प्रिंटर खोजें",
+    "scanUsbBtn": "USB प्रिंटर स्कैन",
+    "downloadPs1Btn": "Windows स्क्रिप्ट (.ps1)",
+    "printerReadyLabel": "प्रिंटर जुड़ल बा",
+    "printerFallbackLabel": "प्रिंटर ना मिलल — Microsoft Print to PDF चालू",
+    "printerScanningLabel": "प्रिंटर खोजा जा रहल बा...",
+    "autoPrintPdfBtn": "ऑटो-प्रिंट / PDF सेव",
+    "autoPrintFallbackToast": "प्रिंटर नइखे — 'Microsoft Print to PDF' / 'Save as PDF' चुनीं।",
+    "autoPrintSentAgentToast": "सीधे प्रिंटर पर भेजल गइल!",
+    "autoPrintStartedToast": "प्रिंटर तैयार बा — प्रिंट चालू!",
+    "usbScanUnsupported": "WebUSB खातिर Chrome/Edge चाहीं।",
+    "usbPrinterAdded": "USB प्रिंटर मिल गइल!",
+    "driverHubTitle": "सब कंपनी के प्रिंटर ड्राइवर",
+    "driverHubSub": "हर बड़ी कंपनी के ऑफिशियल ड्राइवर लिंक नीचे बा।",
+    "driverSearchPlaceholder": "कंपनी भा मॉडल खोजीं (HP, Canon, Epson...)",
+    "officialDriverBtn": "ऑफिशियल ड्राइवर",
+    "setActiveBtn": "एक्टिव करीं",
+    "activePrinterBadge": "एक्टिव",
+    "fallbackActiveBtn": "Microsoft Print to PDF चुनीं",
+    "autoPrintRuleLabel": "प्रिंटर रहले पर ऑटो-प्रिंट (ना त PDF सेव)",
+    "agentUrlLabel": "Local Agent URL",
+    "browserLimitNote": "ब्राउज़र के नियम से वेबसाइट अपने आप ड्राइवर इंस्टॉल ना कर सके।"
   },
   "bn": {
     "subtitleCustomer": "স্ক্যান • আপলোড • UPI পেমেন্ট • দ্রুত প্রিন্ট",
@@ -1287,7 +1375,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share মেনু থেকে Print (AirPrint) নির্বাচন করুন।",
     "mobilePrintSharedToast": "মোবাইল প্রিন্ট / শেয়ার মেনু খোলা হয়েছে!",
     "mobilePrintFallbackToast": "ফাইল ডাউনলোড হয়েছে — খুলে Print করুন!",
-    "noLiveFileToast": "লাইভ ফাইল নেই — টোকেন স্লিপ প্রিন্ট হচ্ছে।"
+    "noLiveFileToast": "লাইভ ফাইল নেই — টোকেন স্লিপ প্রিন্ট হচ্ছে।",
+    "autoDetectBtn": "প্রিন্টার অটো-ডিটেক্ট",
+    "scanUsbBtn": "USB প্রিন্টার স্ক্যান",
+    "downloadPs1Btn": "Windows স্ক্রিপ্ট (.ps1)",
+    "printerReadyLabel": "প্রিন্টার সংযুক্ত",
+    "printerFallbackLabel": "প্রিন্টার নেই — Microsoft Print to PDF সক্রিয়",
+    "printerScanningLabel": "প্রিন্টার খোঁজা হচ্ছে...",
+    "autoPrintPdfBtn": "অটো-প্রিন্ট / PDF সেভ",
+    "autoPrintFallbackToast": "প্রিন্টার নেই — প্রিন্ট ডায়ালগে 'Microsoft Print to PDF' বা 'Save as PDF' বেছে নিন।",
+    "autoPrintSentAgentToast": "লোকাল এজেন্টের মাধ্যমে প্রিন্টারে পাঠানো হয়েছে!",
+    "autoPrintStartedToast": "প্রিন্টার প্রস্তুত — প্রিন্ট শুরু হচ্ছে!",
+    "usbScanUnsupported": "WebUSB-এর জন্য Chrome/Edge প্রয়োজন।",
+    "usbPrinterAdded": "USB প্রিন্টার শনাক্ত হয়েছে!",
+    "driverHubTitle": "সকল ব্র্যান্ডের প্রিন্টার ড্রাইভার হাব",
+    "driverHubSub": "প্রধান সকল কোম্পানির অফিসিয়াল ইউনিভার্সাল ড্রাইভার লিংক।",
+    "driverSearchPlaceholder": "ব্র্যান্ড বা মডেল খুঁজুন (HP, Canon, Epson...)",
+    "officialDriverBtn": "অফিসিয়াল ড্রাইভার",
+    "setActiveBtn": "সক্রিয় করুন",
+    "activePrinterBadge": "সক্রিয়",
+    "fallbackActiveBtn": "Microsoft Print to PDF ব্যবহার",
+    "autoPrintRuleLabel": "প্রিন্টার থাকলে অটো-প্রিন্ট (নাহলে PDF সেভ)",
+    "agentUrlLabel": "Local Print Agent URL",
+    "browserLimitNote": "ব্রাউজার নিরাপত্তার কারণে ওয়েবসাইট নিজে Windows ড্রাইভার ইনস্টল করতে পারে না।"
   },
   "mr": {
     "subtitleCustomer": "स्कॅन • अपलोड • UPI पेमेंट • झटपट प्रिंट",
@@ -1496,7 +1606,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share मेनूमधून Print (AirPrint) निवडा.",
     "mobilePrintSharedToast": "मोबाइल प्रिंट / शेअर मेनू उघडला!",
     "mobilePrintFallbackToast": "फाइल डाउनलोड झाली — उघडून Print करा!",
-    "noLiveFileToast": "लाइव्ह फाइल नाही — टोकन स्लिप प्रिंट होत आहे."
+    "noLiveFileToast": "लाइव्ह फाइल नाही — टोकन स्लिप प्रिंट होत आहे.",
+    "autoDetectBtn": "प्रिंटर ऑटो-डिटेक्ट",
+    "scanUsbBtn": "USB प्रिंटर स्कॅन",
+    "downloadPs1Btn": "Windows स्क्रिप्ट (.ps1)",
+    "printerReadyLabel": "प्रिंटर जोडलेला आहे",
+    "printerFallbackLabel": "प्रिंटर नाही — Microsoft Print to PDF सुरू",
+    "printerScanningLabel": "प्रिंटर शोधत आहे...",
+    "autoPrintPdfBtn": "ऑटो-प्रिंट / PDF सेव्ह",
+    "autoPrintFallbackToast": "प्रिंटर उपलब्ध नाही — 'Microsoft Print to PDF' / 'Save as PDF' निवडा.",
+    "autoPrintSentAgentToast": "थेट प्रिंटरवर पाठवले!",
+    "autoPrintStartedToast": "प्रिंटर तयार — प्रिंट सुरू होत आहे!",
+    "usbScanUnsupported": "WebUSB साठी Chrome/Edge आवश्यक आहे.",
+    "usbPrinterAdded": "USB प्रिंटर सापडला!",
+    "driverHubTitle": "सर्व कंपन्यांचे प्रिंटर ड्रायव्हर हब",
+    "driverHubSub": "सर्व प्रमुख कंपन्यांच्या ऑफिशियल ड्रायव्हर लिंक.",
+    "driverSearchPlaceholder": "ब्रँड किंवा मॉडेल शोधा (HP, Canon, Epson...)",
+    "officialDriverBtn": "ऑफिशियल ड्रायव्हर",
+    "setActiveBtn": "सक्रिय करा",
+    "activePrinterBadge": "सक्रिय",
+    "fallbackActiveBtn": "Microsoft Print to PDF वापरा",
+    "autoPrintRuleLabel": "प्रिंटर असल्यास ऑटो-प्रिंट (नाहीतर PDF सेव्ह)",
+    "agentUrlLabel": "Local Print Agent URL",
+    "browserLimitNote": "ब्राउझर सुरक्षेमुळे वेबसाइट Windows ड्रायव्हर थेट इन्स्टॉल करू शकत नाही."
   },
   "ta": {
     "subtitleCustomer": "ஸ்கேன் • பதிவேற்றம் • UPI பணம் • உடனடி அச்சு",
@@ -1705,7 +1837,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share பட்டியலில் Print (AirPrint) தேர்வு செய்க.",
     "mobilePrintSharedToast": "மொபைல் அச்சு / பகிர்வு திறக்கப்பட்டது!",
     "mobilePrintFallbackToast": "கோப்பு பதிவிறக்கப்பட்டது — திறந்து அச்சிடவும்!",
-    "noLiveFileToast": "நேரடி கோப்பு இல்லை — டோக்கன் சீட்டு அச்சிடப்படுகிறது."
+    "noLiveFileToast": "நேரடி கோப்பு இல்லை — டோக்கன் சீட்டு அச்சிடப்படுகிறது.",
+    "autoDetectBtn": "பிரிண்டரைக் கண்டறி",
+    "scanUsbBtn": "USB பிரிண்டர் ஸ்கேன்",
+    "downloadPs1Btn": "Windows ஸ்கிரிப்ட் (.ps1)",
+    "printerReadyLabel": "பிரிண்டர் இணைக்கப்பட்டுள்ளது",
+    "printerFallbackLabel": "பிரிண்டர் இல்லை — Microsoft Print to PDF இயக்கம்",
+    "printerScanningLabel": "பிரிண்டர் தேடப்படுகிறது...",
+    "autoPrintPdfBtn": "தானியங்கி அச்சு / PDF",
+    "autoPrintFallbackToast": "பிரிண்டர் இல்லை — 'Microsoft Print to PDF' / 'Save as PDF' தேர்வு செய்க.",
+    "autoPrintSentAgentToast": "நேரடியாக பிரிண்டருக்கு அனுப்பப்பட்டது!",
+    "autoPrintStartedToast": "பிரிண்டர் தயார் — அச்சு தொடங்குகிறது!",
+    "usbScanUnsupported": "WebUSB க்கு Chrome/Edge தேவை.",
+    "usbPrinterAdded": "USB பிரிண்டர் கண்டறியப்பட்டது!",
+    "driverHubTitle": "அனைத்து நிறுவன பிரிண்டர் டிரைவர் பட்டியல்",
+    "driverHubSub": "அனைத்து முக்கிய நிறுவனங்களின் அதிகாரப்பூர்வ டிரைவர் இணைப்புகள்.",
+    "driverSearchPlaceholder": "நிறுவனம் அல்லது மாடல் தேடு (HP, Canon, Epson...)",
+    "officialDriverBtn": "அதிகாரப்பூர்வ டிரைவர்",
+    "setActiveBtn": "இயக்கு",
+    "activePrinterBadge": "செயலில்",
+    "fallbackActiveBtn": "Microsoft Print to PDF பயன்படுத்து",
+    "autoPrintRuleLabel": "பிரிண்டர் இருந்தால் தானாக அச்சிடு (இல்லையெனில் PDF)",
+    "agentUrlLabel": "Local Print Agent URL",
+    "browserLimitNote": "பாதுகாப்பு காரணமாக வலைத்தளம் Windows டிரைவர்களை நேரடியாக நிறுவ முடியாது."
   },
   "gu": {
     "subtitleCustomer": "સ્કેન • અપલોડ • UPI પેમેન્ટ • ઝડપી પ્રિન્ટ",
@@ -1914,7 +2068,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share મેનુમાંથી Print (AirPrint) પસંદ કરો.",
     "mobilePrintSharedToast": "મોબાઇલ પ્રિન્ટ / શેર મેનુ ખુલ્યું!",
     "mobilePrintFallbackToast": "ફાઇલ ડાઉનલોડ થઈ — ખોલીને Print કરો!",
-    "noLiveFileToast": "લાઇવ ફાઇલ નથી — ટોકન સ્લિપ પ્રિન્ટ થાય છે."
+    "noLiveFileToast": "લાઇવ ફાઇલ નથી — ટોકન સ્લિપ પ્રિન્ટ થાય છે.",
+    "autoDetectBtn": "પ્રિન્ટર ઓટો-ડિટેક્ટ",
+    "scanUsbBtn": "USB પ્રિન્ટર સ્કેન",
+    "downloadPs1Btn": "Windows સ્ક્રિપ્ટ (.ps1)",
+    "printerReadyLabel": "પ્રિન્ટર જોડાયેલ છે",
+    "printerFallbackLabel": "પ્રિન્ટર નથી — Microsoft Print to PDF ચાલુ",
+    "printerScanningLabel": "પ્રિન્ટર શોધાઈ રહ્યું છે...",
+    "autoPrintPdfBtn": "ઓટો-પ્રિન્ટ / Save PDF",
+    "autoPrintFallbackToast": "પ્રિન્ટર ઉપલબ્ધ નથી — 'Microsoft Print to PDF' / 'Save as PDF' પસંદ કરો.",
+    "autoPrintSentAgentToast": "સીધું પ્રિન્ટર પર મોકલ્યું!",
+    "autoPrintStartedToast": "પ્રિન્ટર તૈયાર — પ્રિન્ટ શરૂ થાય છે!",
+    "usbScanUnsupported": "WebUSB માટે Chrome/Edge જરૂરી છે.",
+    "usbPrinterAdded": "USB પ્રિન્ટર મળ્યું!",
+    "driverHubTitle": "બધી કંપનીઓના પ્રિન્ટર ડ્રાઈવર હબ",
+    "driverHubSub": "તમામ મોટી કંપનીઓના ઓફિશિયલ યુનિવર્સલ ડ્રાઈવર લિંક.",
+    "driverSearchPlaceholder": "બ્રાન્ડ અથવા મોડલ શોધો (HP, Canon, Epson...)",
+    "officialDriverBtn": "ઓફિશિયલ ડ્રાઈવર",
+    "setActiveBtn": "એક્ટિવ કરો",
+    "activePrinterBadge": "એક્ટિવ",
+    "fallbackActiveBtn": "Microsoft Print to PDF વાપરો",
+    "autoPrintRuleLabel": "પ્રિન્ટર હોય તો ઓટો-પ્રિન્ટ (નહીં તો PDF)",
+    "agentUrlLabel": "Local Print Agent URL",
+    "browserLimitNote": "બ્રાઉઝર સુરક્ષાને કારણે વેબસાઈટ Windows ડ્રાઈવર સીધા ઇન્સ્ટોલ કરી શકતી નથી."
   },
   "te": {
     "subtitleCustomer": "స్కాన్ • అప్‌లోడ్ • UPI పేమెంట్ • తక్షణ ప్రింట్",
@@ -2123,7 +2299,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share మెనూ నుండి Print (AirPrint) ఎంచుకోండి.",
     "mobilePrintSharedToast": "మొబైల్ ప్రింట్ / షేర్ మెనూ తెరవబడింది!",
     "mobilePrintFallbackToast": "ఫైల్ డౌన్‌లోడ్ అయింది — తెరిచి Print చేయండి!",
-    "noLiveFileToast": "లైవ్ ఫైల్ లేదు — టోకెన్ స్లిప్ ప్రింట్ అవుతోంది."
+    "noLiveFileToast": "లైవ్ ఫైల్ లేదు — టోకెన్ స్లిప్ ప్రింట్ అవుతోంది.",
+    "autoDetectBtn": "ప్రింటర్ ఆటో-డిటెక్ట్",
+    "scanUsbBtn": "USB ప్రింటర్ స్కాన్",
+    "downloadPs1Btn": "Windows స్క్రిప్ట్ (.ps1)",
+    "printerReadyLabel": "ప్రింటర్ కనెక్ట్ అయింది",
+    "printerFallbackLabel": "ప్రింటర్ లేదు — Microsoft Print to PDF ఆన్",
+    "printerScanningLabel": "ప్రింటర్ వెతుకుతోంది...",
+    "autoPrintPdfBtn": "ఆటో-ప్రింట్ / PDF సేవ్",
+    "autoPrintFallbackToast": "ప్రింటర్ లేదు — 'Microsoft Print to PDF' / 'Save as PDF' ఎంచుకోండి.",
+    "autoPrintSentAgentToast": "నేరుగా ప్రింటర్‌కు పంపబడింది!",
+    "autoPrintStartedToast": "ప్రింటర్ సిద్ధం — ప్రింట్ ప్రారంభమవుతోంది!",
+    "usbScanUnsupported": "WebUSB కోసం Chrome/Edge అవసరం.",
+    "usbPrinterAdded": "USB ప్రింటర్ గుర్తించబడింది!",
+    "driverHubTitle": "అన్ని బ్రాండ్ల ప్రింటర్ డ్రైవర్ హబ్",
+    "driverHubSub": "ప్రధాన కంపెనీల అధికారిక యూనివర్సల్ డ్రైవర్ లింకులు.",
+    "driverSearchPlaceholder": "బ్రాండ్ లేదా మోడల్ వెతకండి (HP, Canon, Epson...)",
+    "officialDriverBtn": "అధికారిక డ్రైవర్",
+    "setActiveBtn": "యాక్టివ్ చేయి",
+    "activePrinterBadge": "యాక్టివ్",
+    "fallbackActiveBtn": "Microsoft Print to PDF వాడు",
+    "autoPrintRuleLabel": "ప్రింటర్ ఉంటే ఆటో-ప్రింట్ (లేకపోతే PDF సేవ్)",
+    "agentUrlLabel": "Local Print Agent URL",
+    "browserLimitNote": "బ్రౌజర్ భద్రత కారణంగా వెబ్‌సైట్ Windows డ్రైవర్లను నేరుగా ఇన్‌స్టాల్ చేయదు."
   },
   "kn": {
     "subtitleCustomer": "ಸ್ಕ್ಯಾನ್ • ಅಪ್‌ಲೋಡ್ • UPI ಪಾವತಿ • ತಕ್ಷಣ ಪ್ರಿಂಟ್",
@@ -2332,7 +2530,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share ಮೆನುವಿನಿಂದ Print (AirPrint) ಆಯ್ಕೆಮಾಡಿ.",
     "mobilePrintSharedToast": "ಮೊಬೈಲ್ ಪ್ರಿಂಟ್ / ಶೇರ್ ತೆರೆಯಲಾಗಿದೆ!",
     "mobilePrintFallbackToast": "ಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ — ತೆರೆದು Print ಮಾಡಿ!",
-    "noLiveFileToast": "ಲೈವ್ ಫೈಲ್ ಇಲ್ಲ — ಟೋಕನ್ ಸ್ಲಿಪ್ ಪ್ರಿಂಟ್ ಆಗುತ್ತಿದೆ."
+    "noLiveFileToast": "ಲೈವ್ ಫೈಲ್ ಇಲ್ಲ — ಟೋಕನ್ ಸ್ಲಿಪ್ ಪ್ರಿಂಟ್ ಆಗುತ್ತಿದೆ.",
+    "autoDetectBtn": "ಪ್ರಿಂಟರ್ ಆಟೋ-ಡಿಟೆಕ್ಟ್",
+    "scanUsbBtn": "USB ಪ್ರಿಂಟರ್ ಸ್ಕ್ಯಾನ್",
+    "downloadPs1Btn": "Windows ಸ್ಕ್ರಿಪ್ಟ್ (.ps1)",
+    "printerReadyLabel": "ಪ್ರಿಂಟರ್ ಸಂಪರ್ಕವಾಗಿದೆ",
+    "printerFallbackLabel": "ಪ್ರಿಂಟರ್ ಇಲ್ಲ — Microsoft Print to PDF ಆನ್",
+    "printerScanningLabel": "ಪ್ರಿಂಟರ್ ಹುಡುಕಲಾಗುತ್ತಿದೆ...",
+    "autoPrintPdfBtn": "ಆಟೋ-ಪ್ರಿಂಟ್ / PDF ಉಳಿಸಿ",
+    "autoPrintFallbackToast": "ಪ್ರಿಂಟರ್ ಇಲ್ಲ — 'Microsoft Print to PDF' / 'Save as PDF' ಆಯ್ಕೆಮಾಡಿ.",
+    "autoPrintSentAgentToast": "ನೇರವಾಗಿ ಪ್ರಿಂಟರ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ!",
+    "autoPrintStartedToast": "ಪ್ರಿಂಟರ್ ಸಿದ್ಧ — ಪ್ರಿಂಟ್ ಆರಂಭವಾಗುತ್ತಿದೆ!",
+    "usbScanUnsupported": "WebUSB ಗೆ Chrome/Edge ಅಗತ್ಯವಿದೆ.",
+    "usbPrinterAdded": "USB ಪ್ರಿಂಟರ್ ಪತ್ತೆಯಾಗಿದೆ!",
+    "driverHubTitle": "ಎಲ್ಲಾ ಬ್ರ್ಯಾಂಡ್ ಪ್ರಿಂಟರ್ ಡ್ರೈವರ್ ಹಬ್",
+    "driverHubSub": "ಎಲ್ಲಾ ಪ್ರಮುಖ ಕಂಪನಿಗಳ ಅಧಿಕೃತ ಡ್ರೈವರ್ ಲಿಂಕ್‌ಗಳು.",
+    "driverSearchPlaceholder": "ಬ್ರ್ಯಾಂಡ್ ಅಥವಾ ಮಾಡೆಲ್ ಹುಡುಕಿ (HP, Canon, Epson...)",
+    "officialDriverBtn": "ಅಧಿಕೃತ ಡ್ರೈವರ್",
+    "setActiveBtn": "ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    "activePrinterBadge": "ಸಕ್ರಿಯ",
+    "fallbackActiveBtn": "Microsoft Print to PDF ಬಳಸಿ",
+    "autoPrintRuleLabel": "ಪ್ರಿಂಟರ್ ಇದ್ದರೆ ಆಟೋ-ಪ್ರಿಂಟ್ (ಇಲ್ಲದಿದ್ದರೆ PDF)",
+    "agentUrlLabel": "Local Print Agent URL",
+    "browserLimitNote": "ಬ್ರೌಸರ್ ಭದ್ರತೆಯಿಂದಾಗಿ ವೆಬ್‌ಸೈಟ್ Windows ಡ್ರೈವರ್‌ಗಳನ್ನು ನೇರವಾಗಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲಾಗದು."
   },
   "ml": {
     "subtitleCustomer": "സ്കാൻ • അപ്‌ലോഡ് • UPI പേയ്‌മെന്റ് • ഉടൻ പ്രിന്റ്",
@@ -2541,7 +2761,29 @@ const QR = (() => {
     "mobilePrintIosDesc": "Share മെനുവിൽ നിന്ന് Print (AirPrint) തിരഞ്ഞെടുക്കുക.",
     "mobilePrintSharedToast": "മൊബൈൽ പ്രിന്റ് / ഷെയർ മെനു തുറന്നു!",
     "mobilePrintFallbackToast": "ഫയൽ ഡൗൺലോഡ് ചെയ്തു — തുറന്ന് Print ചെയ്യുക!",
-    "noLiveFileToast": "ലൈവ് ഫയൽ ഇല്ല — ടോക്കൺ സ്ലിപ്പ് പ്രിന്റ് ചെയ്യുന്നു."
+    "noLiveFileToast": "ലൈവ് ഫയൽ ഇല്ല — ടോക്കൺ സ്ലിപ്പ് പ്രിന്റ് ചെയ്യുന്നു.",
+    "autoDetectBtn": "പ്രിന്റർ ഓട്ടോ-ഡിറ്റക്ട്",
+    "scanUsbBtn": "USB പ്രിന്റർ സ്കാൻ",
+    "downloadPs1Btn": "Windows സ്ക്രിപ്റ്റ് (.ps1)",
+    "printerReadyLabel": "പ്രിന്റർ കണക്ട് ചെയ്തു",
+    "printerFallbackLabel": "പ്രിന്റർ ഇല്ല — Microsoft Print to PDF സജീവം",
+    "printerScanningLabel": "പ്രിന്റർ തിരയുന്നു...",
+    "autoPrintPdfBtn": "ഓട്ടോ-പ്രിന്റ് / PDF സേവ്",
+    "autoPrintFallbackToast": "പ്രിന്റർ ലഭ്യമല്ല — 'Microsoft Print to PDF' / 'Save as PDF' തിരഞ്ഞെടുക്കുക.",
+    "autoPrintSentAgentToast": "നേരിട്ട് പ്രിന്ററിലേക്ക് അയച്ചു!",
+    "autoPrintStartedToast": "പ്രിന്റർ തയ്യാർ — പ്രിന്റ് തുടങ്ങുന്നു!",
+    "usbScanUnsupported": "WebUSB-യ്ക്ക് Chrome/Edge ആവശ്യമാണ്.",
+    "usbPrinterAdded": "USB പ്രിന്റർ കണ്ടെത്തി!",
+    "driverHubTitle": "എല്ലാ ബ്രാൻഡ് പ്രിന്റർ ഡ്രൈവർ ഹബ്",
+    "driverHubSub": "പ്രധാന പ്രിന്റർ കമ്പനികളുടെ ഔദ്യോഗിക യൂണിവേഴ്സൽ ഡ്രൈവർ ലിങ്കുകൾ.",
+    "driverSearchPlaceholder": "ബ്രാൻഡ് അല്ലെങ്കിൽ മോഡൽ തിരയുക (HP, Canon, Epson...)",
+    "officialDriverBtn": "ഔദ്യോഗിക ഡ്രൈവർ",
+    "setActiveBtn": "സജീവമാക്കുക",
+    "activePrinterBadge": "സജീവം",
+    "fallbackActiveBtn": "Microsoft Print to PDF ഉപയോഗിക്കുക",
+    "autoPrintRuleLabel": "പ്രിന്റർ ഉണ്ടെങ്കിൽ ഓട്ടോ-പ്രിന്റ് (ഇല്ലെങ്കിൽ PDF)",
+    "agentUrlLabel": "Local Print Agent URL",
+    "browserLimitNote": "ബ്രൗസർ സുരക്ഷ കാരണം വെബ്സൈറ്റിന് Windows ഡ്രൈവറുകൾ സ്വയം ഇൻസ്റ്റാൾ ചെയ്യാൻ കഴിയില്ല."
   }
 };
 
@@ -2574,6 +2816,8 @@ const QR = (() => {
       enableRandomUpi: true,
       eraseFullRowOnExpire: false,
       requirePreviewBeforePrint: true,
+      autoPrintFallbackPdf: true,
+      localAgentUrl: "http://localhost:5000",
       bulkEnabled: true,
       autoApproveEnabled: true,
       chimeEnabled: true,
@@ -2685,6 +2929,13 @@ const QR = (() => {
       previewZoom: false,
       previewRejectReason: "",
       previewChecks: { readable: false, settings: false, payment: false },
+      // Printer auto-detect & driver hub
+      printerScanState: "pdf_fallback", // "scanning" | "ready" | "pdf_fallback"
+      detectedPrinters: [],
+      localAgentOnline: false,
+      activePrinterName: "Microsoft Print to PDF",
+      activePrinterMode: "pdf", // "physical" | "pdf"
+      driverSearch: "",
       // Admin filter
       queueFilter: "all"
     };
@@ -3322,6 +3573,143 @@ const QR = (() => {
       return `<span class="badge badge-random">${esc(t("badgeRandom"))}</span>`;
     }
 
+
+    const PRINTER_BRAND_DRIVERS = [
+      { id: "ms-pdf", brand: "Microsoft Print to PDF", driver: "Built-in Windows PDF Fallback", type: "Built-in Fallback", models: "Windows 10 / 11 • Auto-Fallback Save as PDF", url: "https://learn.microsoft.com/en-us/windows-hardware/drivers/print/", isFallback: true },
+      { id: "ms-ipp", brand: "Microsoft IPP Class Driver", driver: "Universal Driverless Wi-Fi / LAN", type: "Driverless IPP", models: "Mopria / AirPrint / Network IPP Printers", url: "https://learn.microsoft.com/en-us/windows-hardware/drivers/print/ipp-class-driver" },
+      { id: "hp", brand: "HP", driver: "HP Universal Print Driver (UPD) / HP Smart", type: "Universal UPD", models: "LaserJet M1005, M404dn, Smart Tank 580, Neverstop", url: "https://support.hp.com/drivers" },
+      { id: "canon", brand: "Canon", driver: "Canon UFR II / Generic Plus PCL6", type: "Universal PCL6", models: "LBP2900B, imageCLASS MF244dw, PIXMA G2010 / G3010", url: "https://www.canon.co.in/support" },
+      { id: "epson", brand: "Epson", driver: "Epson Universal Print Driver", type: "Universal UPD", models: "EcoTank L3250, L3210, L8050, M2140, WorkForce", url: "https://www.epson.co.in/support" },
+      { id: "brother", brand: "Brother", driver: "Brother Universal Printer Driver (PCL/PS)", type: "Universal UPD", models: "HL-L2321D, DCP-T426W, DCP-L2541DW, MFC Series", url: "https://support.brother.com/g/b/countrytop.aspx" },
+      { id: "samsung", brand: "Samsung", driver: "Samsung Universal Print Driver V3 (HP)", type: "Universal V3", models: "Xpress M2020, M2835, ML-2161, ProXpress", url: "https://support.hp.com/drivers/printers" },
+      { id: "ricoh", brand: "Ricoh", driver: "Ricoh PCL6 Universal Driver", type: "Universal PCL6", models: "SP 111, SP 210, Aficio MP, IM C Series", url: "https://support.ricoh.com/" },
+      { id: "kyocera", brand: "Kyocera", driver: "Kyocera KX Universal Printer Driver", type: "Universal KX", models: "ECOSYS M2040dn, FS-1025MFP, TASKalfa", url: "https://www.kyoceradocumentsolutions.com/support_product/" },
+      { id: "xerox", brand: "Xerox", driver: "Xerox Global Print Driver (GPD)", type: "Global UPD", models: "WorkCentre 3025, VersaLink, Phaser 3260", url: "https://www.support.xerox.com/" },
+      { id: "pantum", brand: "Pantum", driver: "Pantum Universal Printer Driver", type: "Universal UPD", models: "P2500W, M6500NW, BP5100DN, BM5100", url: "https://global.pantum.com/support/download/driver/" },
+      { id: "thermal", brand: "TVS / Rugtek / Xprinter", driver: "ESC/POS 58mm & 80mm Thermal Driver", type: "Thermal POS", models: "RP3160, RP3200, XP-58, RawBT (Android)", url: "https://www.tvs-e.in/downloads/" }
+    ];
+
+    async function detectPrinters(silent = false) {
+      state.printerScanState = "scanning";
+      if (!silent) render();
+      const found = [];
+      let agentOnline = false;
+      // 1. Probe optional Local Shop Print Agent (Node/Windows helper) with fast timeout
+      const agentBase = String(state.settings.localAgentUrl || "http://localhost:5000").replace(/\/$/, "");
+      if (typeof fetch === "function") {
+        try {
+          const ctrl = typeof AbortController === "function" ? new AbortController() : null;
+          const timer = ctrl ? setTimeout(() => ctrl.abort(), 1200) : null;
+          const res = await fetch(`${agentBase}/api/printers`, ctrl ? { signal: ctrl.signal } : undefined);
+          if (timer) clearTimeout(timer);
+          if (res && res.ok) {
+            const data = await res.json();
+            const arr = Array.isArray(data) ? data : (data.printers || []);
+            for (const p of arr) {
+              const nm = typeof p === "string" ? p : (p.name || p.Name || "Printer");
+              if (!/microsoft print to pdf|onenote|fax|xps/i.test(nm)) {
+                found.push({ name: nm, source: "Local Agent", status: "Ready" });
+              }
+            }
+            agentOnline = true;
+          }
+        } catch {}
+      }
+      // 2. Check already-paired WebUSB printer devices (classCode 7 = Printer)
+      if (typeof navigator !== "undefined" && navigator.usb && typeof navigator.usb.getDevices === "function") {
+        try {
+          const devs = await navigator.usb.getDevices();
+          for (const d of devs) {
+            const label = [d.manufacturerName, d.productName].filter(Boolean).join(" ") || `USB Printer (${d.vendorId}:${d.productId})`;
+            if (!found.some(x => x.name === label)) found.push({ name: label, source: "WebUSB", status: "Ready" });
+          }
+        } catch {}
+      }
+      state.detectedPrinters = found;
+      state.localAgentOnline = agentOnline;
+      if (found.length > 0) {
+        state.printerScanState = "ready";
+        state.activePrinterName = found[0].name;
+        state.activePrinterMode = "physical";
+        if (!silent) showToast(`${t("printerReadyLabel")}: ${found[0].name}`, "success");
+      } else {
+        state.printerScanState = "pdf_fallback";
+        state.activePrinterName = "Microsoft Print to PDF";
+        state.activePrinterMode = "pdf";
+        if (!silent) showToast(t("printerFallbackLabel"), "info");
+      }
+      render();
+      return { found, agentOnline };
+    }
+
+    async function scanUsbPrinter() {
+      if (typeof navigator === "undefined" || !navigator.usb || typeof navigator.usb.requestDevice !== "function") {
+        showToast(t("usbScanUnsupported"), "info");
+        return;
+      }
+      try {
+        const dev = await navigator.usb.requestDevice({ filters: [{ classCode: 7 }] });
+        const label = [dev.manufacturerName, dev.productName].filter(Boolean).join(" ") || `USB Printer (${dev.vendorId}:${dev.productId})`;
+        if (!state.detectedPrinters.some(x => x.name === label)) {
+          state.detectedPrinters.unshift({ name: label, source: "WebUSB", status: "Ready" });
+        }
+        state.printerScanState = "ready";
+        state.activePrinterName = label;
+        state.activePrinterMode = "physical";
+        render();
+        showToast(`${t("usbPrinterAdded")} (${label})`, "success");
+      } catch (err) {
+        if (err && err.name === "NotFoundError") return;
+        showToast(t("usbScanUnsupported"), "info");
+      }
+    }
+
+    async function autoPrintWithFallback(job) {
+      if (!job || job.doc_erased) return;
+      const agentBase = String(state.settings.localAgentUrl || "http://localhost:5000").replace(/\/$/, "");
+      // 1. Direct print via Local Shop Print Agent if connected with a physical printer
+      if (state.localAgentOnline && state.activePrinterMode === "physical" && typeof fetch === "function") {
+        try {
+          const res = await fetch(`${agentBase}/api/print`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ jobId: job.id, fileName: job.file_name, copies: job.copies, colorMode: job.color_mode, sides: job.sides, printer: state.activePrinterName })
+          });
+          if (res && res.ok) {
+            approveVerifiedJob(job.id);
+            showToast(t("autoPrintSentAgentToast"), "success");
+            return { mode: "agent" };
+          }
+        } catch {}
+      }
+      // 2. Check whether a physical printer is active or if we should trigger Microsoft Print to PDF fallback
+      const hasPhysical = state.activePrinterMode === "physical" && state.activePrinterName && !/microsoft print to pdf/i.test(state.activePrinterName);
+      if (hasPhysical) {
+        showToast(`${t("autoPrintStartedToast")} (${state.activePrinterName})`, "success");
+        const prev = getJobPreviewSrc(job);
+        if (prev) printJobInBrowser(job); else printTokenSlip(job.id);
+        return { mode: "physical" };
+      }
+      // 3. Fallback: Microsoft Print to PDF / Save as PDF
+      state.activePrinterName = "Microsoft Print to PDF";
+      state.activePrinterMode = "pdf";
+      state.printerScanState = "pdf_fallback";
+      showToast(t("autoPrintFallbackToast"), "info");
+      const prev = getJobPreviewSrc(job);
+      if (prev) {
+        if (prev.type === "IMAGE") {
+          state.tokenPrintJobId = job.id;
+          render();
+          printTarget("file");
+        } else {
+          printJobInBrowser(job);
+        }
+      } else {
+        printTokenSlip(job.id);
+      }
+      return { mode: "pdf_fallback" };
+    }
+
     function renderHeader() {
       const pending = state.jobs.filter(j => j.status === "Pending Approval").length;
       const opts = LANGS.map(l => `<option value="${l.code}" ${state.lang === l.code ? "selected" : ""}>${l.native}</option>`).join("");
@@ -3822,7 +4210,8 @@ const QR = (() => {
               <div class="row-between" style="padding-top:10px;border-top:1px solid var(--border);">
                 <button type="button" id="btn-prev-reject" class="btn-danger">✕ ${esc(t("rejectBtn"))}</button>
                 <div class="row" style="flex-wrap:wrap;">
-                  ${`<button type="button" id="btn-prev-mobile-print" class="btn-primary">📱 ${esc(t("mobilePrintBtn"))}</button>
+                  ${`<button type="button" id="btn-prev-autoprint-pdf" class="btn-ghost" style="border-color:var(--warning);color:#92400e;background:var(--warning-bg);">⚡ ${esc(t("autoPrintPdfBtn"))}</button>
+                  <button type="button" id="btn-prev-mobile-print" class="btn-primary">📱 ${esc(t("mobilePrintBtn"))}</button>
                   ${prev ? `<button type="button" id="btn-prev-download" class="btn-ghost">⬇ ${esc(t("downloadFileBtn"))}</button>` : ""}
                   <button type="button" id="btn-prev-browser-print" class="btn-ghost">${esc(prev ? t("browserPrintBtn") : t("printTokenBtn"))}</button>`}
                   <button type="button" id="btn-prev-approve" ${isErased ? "disabled style='opacity:.45;cursor:not-allowed;'" : ""} class="btn-success">✓ ${esc(t("verifyPrintBtn"))}</button>
@@ -3903,6 +4292,8 @@ const QR = (() => {
               <label class="row" style="font-size:12px;font-weight:600;cursor:pointer;"><input name="enableRandomUpi" type="checkbox" ${state.settings.enableRandomUpi ? "checked" : ""} /><span>${esc(t("enableRandomUpi"))}</span></label>
               <label class="row" style="font-size:12px;font-weight:600;cursor:pointer;"><input name="eraseFullRowOnExpire" type="checkbox" ${state.settings.eraseFullRowOnExpire ? "checked" : ""} /><span>${esc(t("eraseFullRowLabel"))}</span></label>
               <label class="row" style="font-size:12px;font-weight:600;cursor:pointer;"><input name="requirePreviewBeforePrint" type="checkbox" ${state.settings.requirePreviewBeforePrint ? "checked" : ""} /><span>${esc(t("requirePreviewLabel"))}</span></label>
+              <label class="row" style="font-size:12px;font-weight:600;cursor:pointer;"><input name="autoPrintFallbackPdf" type="checkbox" ${state.settings.autoPrintFallbackPdf ? "checked" : ""} /><span>${esc(t("autoPrintRuleLabel"))}</span></label>
+              <div><label class="label">${esc(t("agentUrlLabel"))}</label><input name="localAgentUrl" class="input mono" value="${esc(state.settings.localAgentUrl || "http://localhost:5000")}" /></div>
               <div><label class="label">${esc(t("upiPoolLabel"))}</label><textarea name="upiPool" rows="4" class="textarea mono">${esc((state.settings.upiPool || []).join("\n"))}</textarea><div class="muted" style="margin-top:4px;">${esc(t("addPoolHint"))}</div></div>
               <button type="submit" class="btn-primary btn-lg">${esc(t("saveSettings"))}</button>
             </form>
@@ -3912,19 +4303,63 @@ const QR = (() => {
     }
 
     function renderPrintersView() {
-      const list = [
-        { name: "HP LaserJet Pro M404dn", mode: "B&W • Duplex", status: "Ready", ip: "192.168.1.40" },
-        { name: "Epson EcoTank L3250", mode: "Color • Wi-Fi", status: "Ready", ip: "192.168.1.42" },
-        { name: "Canon imageCLASS MF244dw", mode: "B&W • LAN/IPP", status: "Standby", ip: "192.168.1.55" }
-      ];
-      return `<section class="stack"><h2 style="margin:0;font-size:18px;font-weight:800;">${esc(t("printersTitle"))}</h2><div class="card stack" style="gap:10px;">
+      const q = (state.driverSearch || "").trim().toLowerCase();
+      const filtered = PRINTER_BRAND_DRIVERS.filter(b => !q || `${b.brand} ${b.driver} ${b.models} ${b.type}`.toLowerCase().includes(q));
+      const isReady = state.activePrinterMode === "physical" && state.printerScanState === "ready";
+      return `
+        <section class="stack">
+          <div class="row-between">
+            <h2 style="margin:0;font-size:18px;font-weight:800;">${esc(t("printersTitle"))}</h2>
+            <div class="row" style="flex-wrap:wrap;">
+              <button type="button" id="btn-detect-printers" class="btn-primary">↻ ${esc(t("autoDetectBtn"))}</button>
+              <button type="button" id="btn-scan-usb" class="btn-ghost">🔌 ${esc(t("scanUsbBtn"))}</button>
+              <a href="./setup_printers_windows.ps1" download="setup_printers_windows.ps1" class="btn-link btn-ghost">⬇ ${esc(t("downloadPs1Btn"))}</a>
+            </div>
+          </div>
+
+          <div class="printer-status-bar ${isReady ? "ready" : "pdf"}">
+            <div class="stack" style="gap:3px;max-width:740px;">
+              <strong style="font-size:13px;">${state.printerScanState === "scanning" ? "⏳ " + esc(t("printerScanningLabel")) : isReady ? "🟢 " + esc(t("printerReadyLabel")) + ": " + esc(state.activePrinterName) : "📄 " + esc(t("printerFallbackLabel"))}</strong>
+              <span class="muted">${esc(t("browserLimitNote"))}</span>
+            </div>
+            <button type="button" id="btn-use-ms-pdf" class="btn-ghost btn-sm">${esc(t("fallbackActiveBtn"))}</button>
+          </div>
+
+          ${state.detectedPrinters.length ? `<div class="printer-grid">${state.detectedPrinters.map(p => `<div class="card row-between" style="padding:12px;"><div><strong style="display:block;font-size:13px;">${esc(p.name)}</strong><span class="muted">${esc(p.source)}</span></div><button type="button" data-select-printer="${esc(p.name)}" class="${state.activePrinterName === p.name ? "btn-success" : "btn-primary"} btn-sm">${esc(state.activePrinterName === p.name ? t("activePrinterBadge") : t("setActiveBtn"))}</button></div>`).join("")}</div>` : ""}
+
+          <div class="card stack" style="gap:12px;">
+            <div class="row-between">
+              <div style="max-width:560px;">
+                <h3 style="margin:0;font-size:15px;font-weight:800;">${esc(t("driverHubTitle"))}</h3>
+                <p class="muted" style="margin:3px 0 0;">${esc(t("driverHubSub"))}</p>
+              </div>
+              <input id="inp-driver-search" class="input" style="max-width:290px;" value="${esc(state.driverSearch)}" placeholder="${esc(t("driverSearchPlaceholder"))}" />
+            </div>
+            <div class="driver-grid">
+              ${filtered.map(b => {
+                const isAct = (b.isFallback && state.activePrinterMode === "pdf") || state.activePrinterName === b.brand;
+                return `<div class="driver-card ${isAct ? "active" : ""}">
+                  <div class="row-between"><strong style="font-size:14px;">${esc(b.brand)}</strong><span class="badge ${b.isFallback ? "badge-unpaid" : "badge-pending"}">${esc(b.type)}</span></div>
+                  <div style="font-size:12px;font-weight:700;">${esc(b.driver)}</div>
+                  <div class="muted">${esc(b.models)}</div>
+                  <div class="row" style="margin-top:auto;padding-top:4px;flex-wrap:wrap;">
+                    <button type="button" data-select-brand="${esc(b.brand)}" data-is-fb="${b.isFallback ? "1" : "0"}" class="${isAct ? "btn-success" : "btn-ghost"} btn-sm">${esc(isAct ? t("activePrinterBadge") : t("setActiveBtn"))}</button>
+                    <a href="${esc(b.url)}" target="_blank" rel="noopener" class="btn-link btn-primary btn-sm">${esc(t("officialDriverBtn"))} ↗</a>
+                  </div>
+                </div>`;
+              }).join("")}
+            </div>
+          </div>
+
+          <div class="card stack" style="gap:10px;">
             <h3 style="margin:0;font-size:15px;font-weight:800;">📱 ${esc(t("mobilePrintGuideTitle"))}</h3>
             <div class="grid-2-sm stack">
               <div class="sub-box stack" style="gap:4px;"><strong>${esc(t("mobilePrintAndroid"))}</strong><span class="muted">${esc(t("mobilePrintAndroidDesc"))}</span></div>
               <div class="sub-box stack" style="gap:4px;"><strong>${esc(t("mobilePrintIos"))}</strong><span class="muted">${esc(t("mobilePrintIosDesc"))}</span></div>
             </div>
           </div>
-          <div class="printer-grid">${list.map(pr => `<div class="card stack" style="gap:8px;"><div class="row-between"><div class="btn-ghost" style="padding:8px;">${IC.printer(16)}</div><span class="badge ${pr.status === "Ready" ? "badge-paid" : "badge-pending"}">${pr.status}</span></div><strong>${esc(pr.name)}</strong><div class="muted">${esc(pr.mode)} • <span class="mono">${pr.ip}</span></div></div>`).join("")}</div></section>`;
+        </section>
+      `;
     }
 
     function renderAutomationView() {
@@ -4063,7 +4498,46 @@ const QR = (() => {
       document.querySelectorAll("[data-rej-chip]").forEach(b => b.onclick = () => { state.previewRejectReason = b.dataset.rejChip; render(); });
       if ($("inp-reject-reason")) $("inp-reject-reason").oninput = e => state.previewRejectReason = e.target.value;
       if ($("btn-prev-reject")) $("btn-prev-reject").onclick = () => rejectJobFromPreview(state.previewJobId, state.previewRejectReason);
-      if ($("btn-prev-approve")) $("btn-prev-approve").onclick = () => approveVerifiedJob(state.previewJobId);
+      if ($("btn-prev-approve")) $("btn-prev-approve").onclick = () => {
+        const j = state.jobs.find(x => x.id === state.previewJobId);
+        approveVerifiedJob(state.previewJobId);
+        if (j && state.settings.autoPrintFallbackPdf) autoPrintWithFallback(j);
+      };
+      if ($("btn-prev-autoprint-pdf")) $("btn-prev-autoprint-pdf").onclick = () => {
+        const j = state.jobs.find(x => x.id === state.previewJobId);
+        if (j) autoPrintWithFallback(j);
+      };
+      if ($("btn-detect-printers")) $("btn-detect-printers").onclick = () => detectPrinters(false);
+      if ($("btn-scan-usb")) $("btn-scan-usb").onclick = scanUsbPrinter;
+      if ($("btn-use-ms-pdf")) $("btn-use-ms-pdf").onclick = () => {
+        state.activePrinterName = "Microsoft Print to PDF";
+        state.activePrinterMode = "pdf";
+        state.printerScanState = "pdf_fallback";
+        render();
+        showToast(t("printerFallbackLabel"), "info");
+      };
+      if ($("inp-driver-search")) $("inp-driver-search").oninput = e => {
+        state.driverSearch = e.target.value;
+        const pos = e.target.selectionStart;
+        render();
+        const el = $("inp-driver-search");
+        if (el) { el.focus(); try { el.setSelectionRange(pos, pos); } catch {} }
+      };
+      document.querySelectorAll("[data-select-printer]").forEach(b => b.onclick = () => {
+        state.activePrinterName = b.dataset.selectPrinter;
+        state.activePrinterMode = "physical";
+        state.printerScanState = "ready";
+        render();
+        showToast(`${t("printerReadyLabel")}: ${b.dataset.selectPrinter}`, "success");
+      });
+      document.querySelectorAll("[data-select-brand]").forEach(b => b.onclick = () => {
+        const isFb = b.dataset.isFb === "1";
+        state.activePrinterName = isFb ? "Microsoft Print to PDF" : b.dataset.selectBrand;
+        state.activePrinterMode = isFb ? "pdf" : "physical";
+        state.printerScanState = isFb ? "pdf_fallback" : "ready";
+        render();
+        showToast(isFb ? t("printerFallbackLabel") : `${t("printerReadyLabel")}: ${b.dataset.selectBrand}`, isFb ? "info" : "success");
+      });
       if ($("btn-prev-browser-print")) $("btn-prev-browser-print").onclick = () => {
         const j = state.jobs.find(x => x.id === state.previewJobId);
         if (j) printJobInBrowser(j);
@@ -4080,6 +4554,8 @@ const QR = (() => {
         state.settings.enableRandomUpi = Boolean(fd.get("enableRandomUpi"));
         state.settings.eraseFullRowOnExpire = Boolean(fd.get("eraseFullRowOnExpire"));
         state.settings.requirePreviewBeforePrint = Boolean(fd.get("requirePreviewBeforePrint"));
+        state.settings.autoPrintFallbackPdf = Boolean(fd.get("autoPrintFallbackPdf"));
+        state.settings.localAgentUrl = String(fd.get("localAgentUrl") || "http://localhost:5000").trim();
         const pool = String(fd.get("upiPool") || "").split(/\r?\n/).map(s => s.trim()).filter(s => s.includes("@"));
         state.settings.upiPool = pool.length ? pool : [...DEFAULT_UPI_POOL];
         if (!state.settings.enableRandomUpi) { state.selectedUpi = state.settings.upiId; state.upiMode = "shop"; }
