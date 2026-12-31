@@ -439,7 +439,19 @@ const QR = (() => {
     "posterStep2": "2. Upload PDF / Photo",
     "posterStep3": "3. Pay UPI & Collect",
     "reportTitle": "Print Queue & Revenue Report",
-    "reportGenerated": "Generated"
+    "reportGenerated": "Generated",
+    "mobilePrintBtn": "Mobile Print",
+    "shareSlipBtn": "Share / Mobile Print",
+    "downloadFileBtn": "Download",
+    "mobilePrintHint": "Android: Share → Print (Wi-Fi / HP Smart / Epson / Canon). iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "Mobile & Wireless Printing Guide",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "Tap Mobile Print to open the Share Sheet, then pick Print Service, HP Smart, Epson iPrint, Canon PRINT, or RawBT for thermal printers.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Tap Mobile Print / Share to open iOS Share Sheet and select Print (AirPrint).",
+    "mobilePrintSharedToast": "Opened mobile print / share sheet!",
+    "mobilePrintFallbackToast": "Downloaded — open the file and tap Print!",
+    "noLiveFileToast": "No live file stored here — printing Token Slip instead."
   },
   "hi": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -636,7 +648,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / फ़ोटो अपलोड करें",
     "posterStep3": "3. UPI पे करें व प्रिंट लें",
     "reportTitle": "प्रिंट क्यू व कमाई रिपोर्ट",
-    "reportGenerated": "तारीख"
+    "reportGenerated": "तारीख",
+    "mobilePrintBtn": "मोबाइल प्रिंट",
+    "shareSlipBtn": "शेयर / मोबाइल प्रिंट",
+    "downloadFileBtn": "डाउनलोड",
+    "mobilePrintHint": "Android: Share → Print (Wi-Fi / HP Smart / Epson / Canon). iPhone: Share → AirPrint।",
+    "mobilePrintGuideTitle": "मोबाइल व वायरलेस प्रिंटिंग गाइड",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "मोबाइल प्रिंट दबाकर Share मेनू खोलें और Print Service, HP Smart, Epson iPrint, Canon PRINT या थर्मल प्रिंटर ऐप (RawBT) चुनें।",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "मोबाइल प्रिंट / शेयर दबाएं और iOS Share मेनू में Print (AirPrint) चुनें।",
+    "mobilePrintSharedToast": "मोबाइल प्रिंट / शेयर मेनू खुल गया!",
+    "mobilePrintFallbackToast": "फ़ाइल डाउनलोड हो गई — खोलकर Print दबाएं!",
+    "noLiveFileToast": "लाइव फ़ाइल उपलब्ध नहीं — टोकन स्लिप प्रिंट की जा रही है।"
   },
   "hinglish": {
     "subtitleCustomer": "Scan • Upload • UPI Pay • Turant Counter Print",
@@ -833,7 +857,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / Photo Upload Karein",
     "posterStep3": "3. UPI Pay & Print Lein",
     "reportTitle": "Print Queue & Revenue Report",
-    "reportGenerated": "Time"
+    "reportGenerated": "Time",
+    "mobilePrintBtn": "Mobile Print",
+    "shareSlipBtn": "Share / Mobile Print",
+    "downloadFileBtn": "Download",
+    "mobilePrintHint": "Android: Share → Print (Wi-Fi / HP Smart / Epson / Canon). iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "Mobile & Wireless Printing Guide",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "Mobile Print dabakar Share sheet kholein aur Print Service, HP Smart, Epson iPrint, Canon PRINT ya RawBT thermal app chunein.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Mobile Print / Share dabakar iOS Share menu mein Print (AirPrint) select karein.",
+    "mobilePrintSharedToast": "Mobile print / share sheet khul gayi!",
+    "mobilePrintFallbackToast": "File download ho gayi — open karke Print karein!",
+    "noLiveFileToast": "Live file available nahi hai — Token Slip print ho rahi hai."
   },
   "bho": {
     "subtitleCustomer": "स्कैन • अपलोड • UPI पेमेंट • तुरंत प्रिंट",
@@ -1030,7 +1066,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / फ़ोटो भेजीं",
     "posterStep3": "3. UPI पे करीं आ प्रिंट लीं",
     "reportTitle": "प्रिंट क्यू आ कमाई रिपोर्ट",
-    "reportGenerated": "समय"
+    "reportGenerated": "समय",
+    "mobilePrintBtn": "मोबाइल प्रिंट",
+    "shareSlipBtn": "शेयर / मोबाइल प्रिंट",
+    "downloadFileBtn": "डाउनलोड",
+    "mobilePrintHint": "Android: Share → Print। iPhone: Share → AirPrint।",
+    "mobilePrintGuideTitle": "मोबाइल से प्रिंट करे के तरीका",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth)",
+    "mobilePrintAndroidDesc": "मोबाइल प्रिंट दबाके Share से प्रिंट ऐप चुन के प्रिंट करीं।",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share मेनू में जाके Print (AirPrint) चुनीं।",
+    "mobilePrintSharedToast": "मोबाइल प्रिंट / शेयर खुल गइल!",
+    "mobilePrintFallbackToast": "फ़ाइल डाउनलोड भइल — खोलके प्रिंट करीं!",
+    "noLiveFileToast": "लाइव फ़ाइल नइखे — टोकन स्लिप प्रिंट हो रहल बा।"
   },
   "bn": {
     "subtitleCustomer": "স্ক্যান • আপলোড • UPI পেমেন্ট • দ্রুত প্রিন্ট",
@@ -1227,7 +1275,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / ছবি আপলোড",
     "posterStep3": "3. UPI পেমেন্ট ও সংগ্রহ",
     "reportTitle": "প্রিন্ট কিউ ও আয় রিপোর্ট",
-    "reportGenerated": "সময়"
+    "reportGenerated": "সময়",
+    "mobilePrintBtn": "মোবাইল প্রিন্ট",
+    "shareSlipBtn": "শেয়ার / মোবাইল প্রিন্ট",
+    "downloadFileBtn": "ডাউনলোড",
+    "mobilePrintHint": "Android: Share → Print। iPhone: Share → AirPrint।",
+    "mobilePrintGuideTitle": "মোবাইল ও ওয়্যারলেস প্রিন্টিং গাইড",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "মোবাইল প্রিন্টে ট্যাপ করে Share মেনু থেকে Print Service, HP Smart বা Epson অ্যাপ বেছে নিন।",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share মেনু থেকে Print (AirPrint) নির্বাচন করুন।",
+    "mobilePrintSharedToast": "মোবাইল প্রিন্ট / শেয়ার মেনু খোলা হয়েছে!",
+    "mobilePrintFallbackToast": "ফাইল ডাউনলোড হয়েছে — খুলে Print করুন!",
+    "noLiveFileToast": "লাইভ ফাইল নেই — টোকেন স্লিপ প্রিন্ট হচ্ছে।"
   },
   "mr": {
     "subtitleCustomer": "स्कॅन • अपलोड • UPI पेमेंट • झटपट प्रिंट",
@@ -1424,7 +1484,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / फोटो अपलोड करा",
     "posterStep3": "3. UPI पे करा व प्रिंट घ्या",
     "reportTitle": "प्रिंट क्यू आणि उत्पन्न रिपोर्ट",
-    "reportGenerated": "वेळ"
+    "reportGenerated": "वेळ",
+    "mobilePrintBtn": "मोबाइल प्रिंट",
+    "shareSlipBtn": "शेअर / मोबाइल प्रिंट",
+    "downloadFileBtn": "डाउनलोड",
+    "mobilePrintHint": "Android: Share → Print। iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "मोबाइल व वायरलेस प्रिंटिंग मार्गदर्शक",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "मोबाइल प्रिंट दाबून Share मधून Print Service, HP Smart, Epson किंवा RawBT निवडा.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share मेनूमधून Print (AirPrint) निवडा.",
+    "mobilePrintSharedToast": "मोबाइल प्रिंट / शेअर मेनू उघडला!",
+    "mobilePrintFallbackToast": "फाइल डाउनलोड झाली — उघडून Print करा!",
+    "noLiveFileToast": "लाइव्ह फाइल नाही — टोकन स्लिप प्रिंट होत आहे."
   },
   "ta": {
     "subtitleCustomer": "ஸ்கேன் • பதிவேற்றம் • UPI பணம் • உடனடி அச்சு",
@@ -1621,7 +1693,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / படம் பதிவேற்றுக",
     "posterStep3": "3. UPI செலுத்தி பெறுக",
     "reportTitle": "அச்சு வரிசை & வருமான அறிக்கை",
-    "reportGenerated": "நேரம்"
+    "reportGenerated": "நேரம்",
+    "mobilePrintBtn": "மொபைல் அச்சு",
+    "shareSlipBtn": "பகிர் / மொபைல் அச்சு",
+    "downloadFileBtn": "பதிவிறக்கம்",
+    "mobilePrintHint": "Android: Share → Print. iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "மொபைல் & வயர்லெஸ் அச்சு வழிகாட்டி",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "மொபைல் அச்சைத் தட்டி Share வழியே Print Service, HP Smart, Epson அல்லது RawBT தேர்வு செய்க.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share பட்டியலில் Print (AirPrint) தேர்வு செய்க.",
+    "mobilePrintSharedToast": "மொபைல் அச்சு / பகிர்வு திறக்கப்பட்டது!",
+    "mobilePrintFallbackToast": "கோப்பு பதிவிறக்கப்பட்டது — திறந்து அச்சிடவும்!",
+    "noLiveFileToast": "நேரடி கோப்பு இல்லை — டோக்கன் சீட்டு அச்சிடப்படுகிறது."
   },
   "gu": {
     "subtitleCustomer": "સ્કેન • અપલોડ • UPI પેમેન્ટ • ઝડપી પ્રિન્ટ",
@@ -1818,7 +1902,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / ફોટો અપલોડ",
     "posterStep3": "3. UPI પેમેન્ટ અને પ્રિન્ટ",
     "reportTitle": "પ્રિન્ટ ક્યૂ અને આવક રિપોર્ટ",
-    "reportGenerated": "સમય"
+    "reportGenerated": "સમય",
+    "mobilePrintBtn": "મોબાઇલ પ્રિન્ટ",
+    "shareSlipBtn": "શેર / મોબાઇલ પ્રિન્ટ",
+    "downloadFileBtn": "ડાઉનલોડ",
+    "mobilePrintHint": "Android: Share → Print. iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "મોબાઇલ અને વાયરલેસ પ્રિન્ટિંગ ગાઇડ",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "મોબાઇલ પ્રિન્ટ દબાવી Share માંથી Print Service, HP Smart, Epson અથવા RawBT પસંદ કરો.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share મેનુમાંથી Print (AirPrint) પસંદ કરો.",
+    "mobilePrintSharedToast": "મોબાઇલ પ્રિન્ટ / શેર મેનુ ખુલ્યું!",
+    "mobilePrintFallbackToast": "ફાઇલ ડાઉનલોડ થઈ — ખોલીને Print કરો!",
+    "noLiveFileToast": "લાઇવ ફાઇલ નથી — ટોકન સ્લિપ પ્રિન્ટ થાય છે."
   },
   "te": {
     "subtitleCustomer": "స్కాన్ • అప్‌లోడ్ • UPI పేమెంట్ • తక్షణ ప్రింట్",
@@ -2015,7 +2111,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / ఫోటో అప్‌లోడ్",
     "posterStep3": "3. UPI చెల్లించి తీసుకోండి",
     "reportTitle": "ప్రింట్ క్యూ & ఆదాయ రిపోర్ట్",
-    "reportGenerated": "సమయం"
+    "reportGenerated": "సమయం",
+    "mobilePrintBtn": "మొబైల్ ప్రింట్",
+    "shareSlipBtn": "షేర్ / మొబైల్ ప్రింట్",
+    "downloadFileBtn": "డౌన్‌లోడ్",
+    "mobilePrintHint": "Android: Share → Print. iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "మొబైల్ & వైర్‌లెస్ ప్రింటింగ్ గైడ్",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "మొబైల్ ప్రింట్ నొక్కి Share నుండి Print Service, HP Smart, Epson లేదా RawBT ఎంచుకోండి.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share మెనూ నుండి Print (AirPrint) ఎంచుకోండి.",
+    "mobilePrintSharedToast": "మొబైల్ ప్రింట్ / షేర్ మెనూ తెరవబడింది!",
+    "mobilePrintFallbackToast": "ఫైల్ డౌన్‌లోడ్ అయింది — తెరిచి Print చేయండి!",
+    "noLiveFileToast": "లైవ్ ఫైల్ లేదు — టోకెన్ స్లిప్ ప్రింట్ అవుతోంది."
   },
   "kn": {
     "subtitleCustomer": "ಸ್ಕ್ಯಾನ್ • ಅಪ್‌ಲೋಡ್ • UPI ಪಾವತಿ • ತಕ್ಷಣ ಪ್ರಿಂಟ್",
@@ -2212,7 +2320,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / ಫೋಟೋ ಅಪ್‌ಲೋಡ್",
     "posterStep3": "3. UPI ಪಾವತಿಸಿ ಪಡೆಯಿರಿ",
     "reportTitle": "ಪ್ರಿಂಟ್ ಕ್ಯೂ & ಆದಾಯ ವರದಿ",
-    "reportGenerated": "ಸಮಯ"
+    "reportGenerated": "ಸಮಯ",
+    "mobilePrintBtn": "ಮೊಬೈಲ್ ಪ್ರಿಂಟ್",
+    "shareSlipBtn": "ಶೇರ್ / ಮೊಬೈಲ್ ಪ್ರಿಂಟ್",
+    "downloadFileBtn": "ಡೌನ್‌ಲೋಡ್",
+    "mobilePrintHint": "Android: Share → Print. iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "ಮೊಬೈಲ್ & ವೈರ್‌ಲೆಸ್ ಪ್ರಿಂಟಿಂಗ್ ಮಾರ್ಗದರ್ಶಿ",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "ಮೊಬೈಲ್ ಪ್ರಿಂಟ್ ಒತ್ತಿ Share ನಿಂದ Print Service, HP Smart, Epson ಅಥವಾ RawBT ಆಯ್ಕೆಮಾಡಿ.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share ಮೆನುವಿನಿಂದ Print (AirPrint) ಆಯ್ಕೆಮಾಡಿ.",
+    "mobilePrintSharedToast": "ಮೊಬೈಲ್ ಪ್ರಿಂಟ್ / ಶೇರ್ ತೆರೆಯಲಾಗಿದೆ!",
+    "mobilePrintFallbackToast": "ಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ — ತೆರೆದು Print ಮಾಡಿ!",
+    "noLiveFileToast": "ಲೈವ್ ಫೈಲ್ ಇಲ್ಲ — ಟೋಕನ್ ಸ್ಲಿಪ್ ಪ್ರಿಂಟ್ ಆಗುತ್ತಿದೆ."
   },
   "ml": {
     "subtitleCustomer": "സ്കാൻ • അപ്‌ലോഡ് • UPI പേയ്‌മെന്റ് • ഉടൻ പ്രിന്റ്",
@@ -2409,7 +2529,19 @@ const QR = (() => {
     "posterStep2": "2. PDF / ഫോട്ടോ അപ്‌ലോഡ്",
     "posterStep3": "3. UPI അടച്ച് വാങ്ങുക",
     "reportTitle": "പ്രിന്റ് ക്യൂ & വരുമാന റിപ്പോർട്ട്",
-    "reportGenerated": "സമയം"
+    "reportGenerated": "സമയം",
+    "mobilePrintBtn": "മൊബൈൽ പ്രിന്റ്",
+    "shareSlipBtn": "ഷെയർ / മൊബൈൽ പ്രിന്റ്",
+    "downloadFileBtn": "ഡൗൺലോഡ്",
+    "mobilePrintHint": "Android: Share → Print. iPhone: Share → AirPrint.",
+    "mobilePrintGuideTitle": "മൊബൈൽ & വയർലെസ് പ്രിന്റിംഗ് ഗൈഡ്",
+    "mobilePrintAndroid": "Android (Wi-Fi / Bluetooth / OTG)",
+    "mobilePrintAndroidDesc": "മൊബൈൽ പ്രിന്റ് അമർത്തി Share മെനുവിൽ നിന്ന് Print Service, HP Smart, Epson അല്ലെങ്കിൽ RawBT തിരഞ്ഞെടുക്കുക.",
+    "mobilePrintIos": "iPhone / iPad (AirPrint)",
+    "mobilePrintIosDesc": "Share മെനുവിൽ നിന്ന് Print (AirPrint) തിരഞ്ഞെടുക്കുക.",
+    "mobilePrintSharedToast": "മൊബൈൽ പ്രിന്റ് / ഷെയർ മെനു തുറന്നു!",
+    "mobilePrintFallbackToast": "ഫയൽ ഡൗൺലോഡ് ചെയ്തു — തുറന്ന് Print ചെയ്യുക!",
+    "noLiveFileToast": "ലൈവ് ഫയൽ ഇല്ല — ടോക്കൺ സ്ലിപ്പ് പ്രിന്റ് ചെയ്യുന്നു."
   }
 };
 
@@ -2675,6 +2807,109 @@ const QR = (() => {
     function printShopPoster() {
       printTarget("poster");
     }
+
+    function dataUrlToBlob(dataUrl, fallbackMime) {
+      const parts = String(dataUrl).split(",");
+      if (parts.length < 2) return null;
+      const mimeMatch = parts[0].match(/:(.*?);/);
+      const mime = mimeMatch ? mimeMatch[1] : (fallbackMime || "application/octet-stream");
+      const bin = atob(parts[1]);
+      const arr = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      return new Blob([arr], { type: mime });
+    }
+
+    async function getJobFileObject(job) {
+      const prev = getJobPreviewSrc(job);
+      if (!prev) return null;
+      try {
+        let blob = null;
+        if (String(prev.url).startsWith("data:")) {
+          blob = dataUrlToBlob(prev.url, prev.mime);
+        } else if (typeof fetch === "function") {
+          const res = await fetch(prev.url);
+          blob = await res.blob();
+        }
+        if (!blob) return null;
+        const mime = blob.type || prev.mime || (prev.type === "PDF" ? "application/pdf" : "image/png");
+        const safeName = (job.file_name && !job.doc_erased) ? job.file_name : `print-${job.id}.${prev.type === "PDF" ? "pdf" : "png"}`;
+        if (typeof File === "function") return new File([blob], safeName, { type: mime });
+        return blob;
+      } catch {
+        return null;
+      }
+    }
+
+    function downloadJobFile(job) {
+      const prev = getJobPreviewSrc(job);
+      if (!prev) { showToast(t("noLiveFileToast"), "info"); printTokenSlip(job.id); return; }
+      const a = document.createElement("a");
+      a.href = prev.url;
+      a.download = (job.file_name && !job.doc_erased) ? job.file_name : `print-${job.id}`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      showToast(t("mobilePrintFallbackToast"), "success");
+    }
+
+    async function mobilePrintJob(job) {
+      if (!job) return;
+      const prev = getJobPreviewSrc(job);
+      if (!prev) {
+        showToast(t("noLiveFileToast"), "info");
+        printTokenSlip(job.id);
+        return;
+      }
+      // 1. Try native mobile Web Share Sheet with actual File (Android Print / AirPrint / HP Smart / Epson / Canon)
+      try {
+        const fileObj = await getJobFileObject(job);
+        if (fileObj && navigator && typeof navigator.share === "function" && (!navigator.canShare || navigator.canShare({ files: [fileObj] }))) {
+          await navigator.share({
+            files: [fileObj],
+            title: `${state.settings.shopName} — #${job.id}`,
+            text: `${job.file_name} (${job.pages}p × ${job.copies}c • ${job.color_mode.toUpperCase()} • ${job.sides})`
+          });
+          showToast(t("mobilePrintSharedToast"), "success");
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+      // 2. Fallback for images: in-page print (no blocked popups on iOS/Android!)
+      if (prev.type === "IMAGE") {
+        state.tokenPrintJobId = job.id;
+        render();
+        printTarget("file");
+        return;
+      }
+      // 3. Fallback for PDFs: download so mobile user can open & tap Print
+      downloadJobFile(job);
+    }
+
+    async function shareJobSlip(job) {
+      if (!job) return;
+      const lines = [
+        `${state.settings.shopName} — Print Token`,
+        `Token: #${job.id}`,
+        `Customer: ${job.customer_name}`,
+        `File: ${job.file_name}`,
+        `Specs: ${job.pages}p × ${job.copies}c • ${job.color_mode.toUpperCase()} • ${job.sides}`,
+        `Total: ₹${job.total_price} (${job.payment_status} • ${job.payment_method})`,
+        job.upi_id ? `UPI: ${job.upi_id}` : "",
+        job.utr ? `UTR: ${job.utr}` : ""
+      ].filter(Boolean).join("\n");
+      try {
+        if (navigator && typeof navigator.share === "function") {
+          await navigator.share({ title: `Print Token #${job.id}`, text: lines });
+          showToast(t("mobilePrintSharedToast"), "success");
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+      copyText(lines);
+    }
+
     function printQueueReport() {
       printTarget("report");
     }
@@ -3191,6 +3426,8 @@ const QR = (() => {
           <div class="grid-2">
             <button data-open-receipt="${esc(job.id)}" class="btn-primary" style="padding:11px;">${IC.receipt(15)}<span>${esc(t("viewReceipt"))}</span></button>
             <button type="button" data-print-token="${esc(job.id)}" class="btn-ghost" style="padding:11px;">${IC.printer(14)}<span>${esc(t("printTokenBtn"))}</span></button>
+            <button type="button" data-mobile-print="${esc(job.id)}" class="btn-success" style="padding:11px;">📱 ${esc(t("mobilePrintBtn"))}</button>
+            <button type="button" data-share-slip="${esc(job.id)}" class="btn-ghost" style="padding:11px;">${esc(t("shareSlipBtn"))}</button>
             <button id="btn-new-upload" class="btn-ghost" style="padding:11px;grid-column:span 2;">${esc(t("newUpload"))}</button>
           </div>
         </div>
@@ -3435,6 +3672,11 @@ const QR = (() => {
             <div style="font-size:10px;color:#64748b;">${esc(new Date(tokJob.created_at).toLocaleString())}</div>
           </div>
         </div>` : ""}
+        ${(() => {
+          const prev = tokJob ? getJobPreviewSrc(tokJob) : null;
+          if (!prev || prev.type !== "IMAGE") return "";
+          return `<div id="printable-file-sheet" class="print-only-sheet"><img src="${prev.url}" alt="${esc(tokJob.file_name)}" /></div>`;
+        })()}
         <div id="printable-report" class="print-only-sheet">
           <div class="report-sheet">
             <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #0f172a;padding-bottom:8px;">
@@ -3467,6 +3709,7 @@ const QR = (() => {
           <div style="max-width:520px;width:100%;" class="stack">
             <div class="row no-print" style="justify-content:flex-end;">
               <button type="button" id="btn-toggle-thermal" class="btn-ghost">${esc(state.receiptThermal ? t("standardBillBtn") : t("thermalBillBtn"))}</button>
+              <button type="button" data-share-slip="${esc(job.id)}" class="btn-ghost">📱 ${esc(t("shareSlipBtn"))}</button>
               <button type="button" data-print-token="${esc(job.id)}" class="btn-ghost">${esc(t("printTokenBtn"))}</button>
               <button type="button" id="btn-print-receipt" class="btn-primary">${IC.printer(14)}<span>${esc(t("printBill"))}</span></button>
               <button id="btn-close-receipt" class="btn-ghost">${esc(t("close"))}</button>
@@ -3575,10 +3818,13 @@ const QR = (() => {
                 <input id="inp-reject-reason" class="input" value="${esc(state.previewRejectReason)}" placeholder="${esc(t("rejectPlaceholder"))}" />
               </div>
 
+              <div class="mobile-print-box">📱 ${esc(t("mobilePrintHint"))}</div>
               <div class="row-between" style="padding-top:10px;border-top:1px solid var(--border);">
                 <button type="button" id="btn-prev-reject" class="btn-danger">✕ ${esc(t("rejectBtn"))}</button>
                 <div class="row" style="flex-wrap:wrap;">
-                  ${`<button type="button" id="btn-prev-browser-print" class="btn-ghost">${esc(prev ? t("browserPrintBtn") : t("printTokenBtn"))}</button>`}
+                  ${`<button type="button" id="btn-prev-mobile-print" class="btn-primary">📱 ${esc(t("mobilePrintBtn"))}</button>
+                  ${prev ? `<button type="button" id="btn-prev-download" class="btn-ghost">⬇ ${esc(t("downloadFileBtn"))}</button>` : ""}
+                  <button type="button" id="btn-prev-browser-print" class="btn-ghost">${esc(prev ? t("browserPrintBtn") : t("printTokenBtn"))}</button>`}
                   <button type="button" id="btn-prev-approve" ${isErased ? "disabled style='opacity:.45;cursor:not-allowed;'" : ""} class="btn-success">✓ ${esc(t("verifyPrintBtn"))}</button>
                 </div>
               </div>
@@ -3671,7 +3917,14 @@ const QR = (() => {
         { name: "Epson EcoTank L3250", mode: "Color • Wi-Fi", status: "Ready", ip: "192.168.1.42" },
         { name: "Canon imageCLASS MF244dw", mode: "B&W • LAN/IPP", status: "Standby", ip: "192.168.1.55" }
       ];
-      return `<section class="stack"><h2 style="margin:0;font-size:18px;font-weight:800;">${esc(t("printersTitle"))}</h2><div class="printer-grid">${list.map(pr => `<div class="card stack" style="gap:8px;"><div class="row-between"><div class="btn-ghost" style="padding:8px;">${IC.printer(16)}</div><span class="badge ${pr.status === "Ready" ? "badge-paid" : "badge-pending"}">${pr.status}</span></div><strong>${esc(pr.name)}</strong><div class="muted">${esc(pr.mode)} • <span class="mono">${pr.ip}</span></div></div>`).join("")}</div></section>`;
+      return `<section class="stack"><h2 style="margin:0;font-size:18px;font-weight:800;">${esc(t("printersTitle"))}</h2><div class="card stack" style="gap:10px;">
+            <h3 style="margin:0;font-size:15px;font-weight:800;">📱 ${esc(t("mobilePrintGuideTitle"))}</h3>
+            <div class="grid-2-sm stack">
+              <div class="sub-box stack" style="gap:4px;"><strong>${esc(t("mobilePrintAndroid"))}</strong><span class="muted">${esc(t("mobilePrintAndroidDesc"))}</span></div>
+              <div class="sub-box stack" style="gap:4px;"><strong>${esc(t("mobilePrintIos"))}</strong><span class="muted">${esc(t("mobilePrintIosDesc"))}</span></div>
+            </div>
+          </div>
+          <div class="printer-grid">${list.map(pr => `<div class="card stack" style="gap:8px;"><div class="row-between"><div class="btn-ghost" style="padding:8px;">${IC.printer(16)}</div><span class="badge ${pr.status === "Ready" ? "badge-paid" : "badge-pending"}">${pr.status}</span></div><strong>${esc(pr.name)}</strong><div class="muted">${esc(pr.mode)} • <span class="mono">${pr.ip}</span></div></div>`).join("")}</div></section>`;
     }
 
     function renderAutomationView() {
@@ -3775,6 +4028,22 @@ const QR = (() => {
       if ($("btn-print-receipt")) $("btn-print-receipt").onclick = () => printTarget("receipt");
       if ($("btn-toggle-thermal")) $("btn-toggle-thermal").onclick = () => { state.receiptThermal = !state.receiptThermal; render(); };
       document.querySelectorAll("[data-print-token]").forEach(b => b.onclick = () => printTokenSlip(b.dataset.printToken));
+      document.querySelectorAll("[data-mobile-print]").forEach(b => b.onclick = () => {
+        const j = state.jobs.find(x => x.id === b.dataset.mobilePrint);
+        if (j) mobilePrintJob(j);
+      });
+      document.querySelectorAll("[data-share-slip]").forEach(b => b.onclick = () => {
+        const j = state.jobs.find(x => x.id === b.dataset.shareSlip);
+        if (j) shareJobSlip(j);
+      });
+      if ($("btn-prev-mobile-print")) $("btn-prev-mobile-print").onclick = () => {
+        const j = state.jobs.find(x => x.id === state.previewJobId);
+        if (j) mobilePrintJob(j);
+      };
+      if ($("btn-prev-download")) $("btn-prev-download").onclick = () => {
+        const j = state.jobs.find(x => x.id === state.previewJobId);
+        if (j) downloadJobFile(j);
+      };
       if ($("btn-clear-done")) $("btn-clear-done").onclick = () => { state.jobs = state.jobs.filter(j => j.status !== "Printed" && j.status !== "Printed & Paid"); saveAll(); render(); };
       document.querySelectorAll("[data-preview-job]").forEach(b => b.onclick = () => openAdminPreview(b.dataset.previewJob));
       document.querySelectorAll("[data-print-job]").forEach(b => b.onclick = () => {
